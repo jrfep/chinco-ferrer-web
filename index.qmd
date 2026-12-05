@@ -1,7 +1,5 @@
 ---
-title: "Dr. José Chiquinquirá «Chinco» Ferrer González"
 pagetitle: "Dr. José Chiquinquirá «Chinco» Ferrer González (1938–2026)"
-title-block-style: none
 toc: false
 ---
 
