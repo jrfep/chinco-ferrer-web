@@ -1,0 +1,181 @@
+---
+title: "Galería fotográfica"
+subtitle: "Archivo histórico, institucional y memoria familiar · Haga clic en cualquier fotografía para ampliarla"
+toc: true
+---
+
+::: {.callout-note appearance="simple"}
+Haga clic sobre cualquiera de las fotografías para abrirla a pantalla completa con su descripción detallada y navegar con las flechas del teclado.
+:::
+
+## Vida académica, institucional y reconocimientos
+
+::: {.photo-grid}
+
+::: {.photo-card .portrait-fit}
+![Rector de La Universidad del Zulia](images/rector-luz-toga.jpg){group="galeria" description="El Dr. José Chiquinquirá Ferrer González portando la toga y la medalla rectoral de La Universidad del Zulia durante su gestión como duodécimo rector (1984–1988), el primer ingeniero en dirigir la institución."}
+
+::: {.photo-meta}
+[1984–1988]{.photo-year}
+**Duodécimo Rector de LUZ**
+Con toga académica y medalla rectoral de La Universidad del Zulia.
+:::
+:::
+
+::: {.photo-card}
+![Visita del papa Juan Pablo II a Maracaibo](images/papa-juan-pablo-ii-1985.jpg){group="galeria" description="Enero de 1985: El Rector de LUZ, Dr. José Chiquinquirá Ferrer, saludando al papa Juan Pablo II durante la histórica visita papal a Maracaibo en Grano de Oro."}
+
+::: {.photo-meta}
+[Enero de 1985]{.photo-year}
+**Visita de Juan Pablo II a Maracaibo**
+Representando a la comunidad universitaria de LUZ durante la visita papal.
+:::
+:::
+
+::: {.photo-card}
+![Presidiendo un acto de grado en LUZ](images/acto-grado-luz.jpg){group="galeria" description="Solemne acto de grado en La Universidad del Zulia, bajo el escudo institucional, durante la gestión rectoral del Dr. Ferrer."}
+
+::: {.photo-meta}
+[1984–1988]{.photo-year}
+**Solemne acto de grado en LUZ**
+Imposición de medallas y títulos universitarios bajo el escudo de LUZ.
+:::
+:::
+
+::: {.photo-card}
+![Congreso técnico con el Dr. S. M. Farouq Ali](images/congreso-farouq-ali.jpg){group="galeria" description="Fotografía de archivo junto a su tutor doctoral y maestro en recuperación térmica, el Dr. S. M. Farouq Ali (en el podio), mientras el Dr. Ferrer toma notas en la mesa técnica."}
+
+::: {.photo-meta}
+[Archivo técnico]{.photo-year}
+**Junto al Dr. S. M. Farouq Ali**
+Compartiendo mesa técnica con su tutor doctoral en Penn State y colega de investigación.
+:::
+:::
+
+::: {.photo-card}
+![Miembros Fundadores de la ANIH](images/anih-miembros-fundadores.jpg){group="galeria" description="Miembros Fundadores de la Academia Nacional de la Ingeniería y el Hábitat (ANIH) reunidos en el Paraninfo del Palacio de las Academias en Caracas. El Dr. Ferrer (Sillón V) aparece de pie en la segunda fila, extremo izquierdo."}
+
+::: {.photo-meta}
+[Academia Nacional]{.photo-year}
+**Miembros Fundadores de la ANIH**
+En el Palacio de las Academias (Caracas), donde ocupó el Sillón V como Individuo de Número.
+:::
+:::
+
+::: {.photo-card .press-fit}
+![Premio SAPLEZ — Diario Versión Final](images/premio-saplez-prensa.png){group="galeria" description="Reseña publicada por Ernesto Vera en el Diario Versión Final con motivo de la entrega del Premio SAPLEZ por las Pequeñas Ligas del Estado Zulia, destacando su liderazgo en JUVINES, Bolivarianos 1989, Pequeñas Ligas 1995 y Maracaibo '98."}
+
+::: {.photo-meta}
+[2009 · Prensa zuliana]{.photo-year}
+**Premio SAPLEZ (*Diario Versión Final*)**
+«Lo importante del deporte no es vivir más tiempo, sino vivir mejor».
+:::
+:::
+
+::: {.photo-card}
+![Primera entrega del Premio SVIP (2022)](images/premio-svip-2022.jpg){group="galeria" description="17 de noviembre de 2022: El Dr. José Chiquinquirá Ferrer junto a su esposa Magdalena y su hijo Juan Carlos participando desde Monterrey en la primera edición del Premio Honorífico «Dr. José Chiquinquirá Ferrer» al Mérito Académico de la SVIP."}
+
+::: {.photo-meta}
+[17 de noviembre de 2022]{.photo-year}
+**1.ª Edición Premio Honorífico SVIP**
+Acompañado por Magdalena y Juan Carlos durante la ceremonia virtual de la SVIP.
+:::
+:::
+
+:::
+
+## Raíces y memoria familiar
+
+::: {.photo-grid}
+
+::: {.photo-card .portrait-fit}
+![Rafael Ferrer, su padre](images/padres-rafael-ferrer.jpg){group="galeria" description="Retrato familiar de Rafael Ferrer, padre de José Chiquinquirá Ferrer González."}
+
+::: {.photo-meta}
+[Orígenes · Zulia]{.photo-year}
+**Rafael Ferrer**
+Retrato de archivo de su padre, pilar de sus raíces zulianas.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![Ángela González de Ferrer, su madre](images/padres-angela-gonzalez.jpg){group="galeria" description="Retrato familiar de Ángela González de Ferrer, su madre, quien eligió llamarlo «Chiquinquirá» por haber nacido el 8 de diciembre, día de la Purísima Virgen María."}
+
+::: {.photo-meta}
+[Orígenes · Zulia]{.photo-year}
+**Ángela González de Ferrer**
+Retrato de archivo de su madre, a quien siempre estuvo profundamente unido.
+:::
+:::
+
+::: {.photo-card}
+![Celebración de los 70 años en familia](images/cumpleanos-70-familia-2008.jpg){group="galeria" description="Diciembre de 2008: Celebración de los 70 años de «Chinco» Ferrer rodeado de su esposa Magdalena Beatriz Paris de Ferrer y sus tres hijos: Juan Carlos, Mónica Beatriz y José Rafael."}
+
+::: {.photo-meta}
+[Diciembre de 2008]{.photo-year}
+**Celebración de sus 70 años**
+Con Magdalena y sus tres hijos: Juan Carlos, Mónica Beatriz y José Rafael.
+:::
+:::
+
+::: {.photo-card}
+![Bailando con Magdalena](images/chinco-magdalena-baile.jpg){group="galeria" description="Un instante entrañable de alegría y complicidad entre José Chiquinquirá «Chinco» Ferrer y Magdalena Beatriz Paris de Ferrer."}
+
+::: {.photo-meta}
+[Vida familiar]{.photo-year}
+**Con Magdalena**
+Un momento espontáneo de baile, sonrisas y complicidad.
+:::
+:::
+
+::: {.photo-card}
+![Navidad en familia (2006)](images/navidad-familia-2006.jpg){group="galeria" description="Diciembre de 2006: Reunión navideña familiar junto a Magdalena, Mónica y seres queridos."}
+
+::: {.photo-meta}
+[Diciembre de 2006]{.photo-year}
+**Navidad en familia**
+Encuentro decembrino compartiendo en el hogar.
+:::
+:::
+
+::: {.photo-card}
+![Sonrisas en reunión familiar](images/chinco-familia-sonrisa-1.jpg){group="galeria" description="Compartiendo una gran sonrisa en reunión familiar."}
+
+::: {.photo-meta}
+[Memoria familiar]{.photo-year}
+**Alegría compartida**
+Su carácter afable y cercano en un reencuentro familiar.
+:::
+:::
+
+::: {.photo-card}
+![Encuentro familiar con su hermana](images/chinco-familia-sonrisa-2.jpg){group="galeria" description="Otro instante entrañable de sonrisas y afecto en familia."}
+
+::: {.photo-meta}
+[Memoria familiar]{.photo-year}
+**Afecto en familia**
+Compartiendo sonrisas en reunión familiar.
+:::
+:::
+
+::: {.photo-card}
+![Mesa familiar entre generaciones](images/familia-generaciones.jpg){group="galeria" description="Compartiendo alrededor de la mesa junto a Magdalena, hijas y nietos."}
+
+::: {.photo-meta}
+[Generaciones]{.photo-year}
+**Con esposa, hijas y nietos**
+Rodeado del cariño de varias generaciones de la familia.
+:::
+:::
+
+::: {.photo-card}
+![Junto a José Rafael en Monterrey](images/chinco-jose-rafael-monterrey.jpg){group="galeria" description="José Chiquinquirá Ferrer junto a su hijo José Rafael en Monterrey, México."}
+
+::: {.photo-meta}
+[Monterrey, México]{.photo-year}
+**Con su hijo José Rafael**
+Un retrato cercano durante su etapa en Monterrey.
+:::
+:::
+
+:::

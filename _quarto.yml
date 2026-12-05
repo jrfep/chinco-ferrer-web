@@ -1,0 +1,68 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - biografia.qmd
+    - trayectoria.qmd
+    - testimonios.qmd
+    - galeria.qmd
+    - cronologia.qmd
+  resources:
+    - images/**
+    - scripts/lang-switch.js
+
+lang: es
+
+website:
+  title: "Dr. José Chiquinquirá Ferrer González"
+  description: "Sitio conmemorativo dedicado a la vida, obra académica, trayectoria petrolera, gestión deportiva y memoria familiar del Dr. José Chiquinquirá «Chinco» Ferrer González (1938–2026)."
+  bread-crumbs: false
+  back-to-top-navigation: true
+  navbar:
+    background: "#1B365D"
+    foreground: "#FAF8F5"
+    search: true
+    left:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Biografía"
+        href: biografia.qmd
+      - text: "Trayectoria"
+        href: trayectoria.qmd
+      - text: "Testimonios"
+        href: testimonios.qmd
+      - text: "Galería"
+        href: galeria.qmd
+      - text: "Cronología"
+        href: cronologia.qmd
+    right:
+      - text: "English"
+        icon: globe
+        href: en/index.html
+  page-footer:
+    background: "#132744"
+    foreground: "#E6E2DA"
+    left: |
+      **En memoria de José Chiquinquirá «Chinco» Ferrer González (1938–2026)**
+    right: |
+      Archivo biográfico familiar · [English version](en/index.html)
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles/memorial.scss
+    toc: true
+    toc-title: "En esta página"
+    toc-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true
+    lightbox:
+      match: auto
+      effect: fade
+      desc-position: bottom
+      loop: true
+    include-after-body:
+      text: |
+        <script src="scripts/lang-switch.js"></script>

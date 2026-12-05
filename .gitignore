@@ -1,0 +1,13 @@
+# Quarto build output & cache
+_site/
+.quarto/
+en/.quarto/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.env
+
+/.quarto/
+**/*.quarto_ipynb

@@ -1,0 +1,181 @@
+---
+title: "Photo Gallery"
+subtitle: "Historical, institutional, and family archive · Click any photograph to view full screen"
+toc: true
+---
+
+::: {.callout-note appearance="simple"}
+Click on any photograph below to open it full screen with its full contextual caption and browse using the arrow keys.
+:::
+
+## Academic Life, Public Service & Honors
+
+::: {.photo-grid}
+
+::: {.photo-card .portrait-fit}
+![Rector of La Universidad del Zulia](../images/rector-luz-toga.jpg){group="gallery-en" description="Dr. José Chiquinquirá Ferrer González wearing academic regalia and the Rector's medal during his term as Twelfth Rector of La Universidad del Zulia (1984–1988), the first engineer to lead the university."}
+
+::: {.photo-meta}
+[1984–1988]{.photo-year}
+**Twelfth Rector of LUZ**
+In academic regalia with the Rector's medal of La Universidad del Zulia.
+:::
+:::
+
+::: {.photo-card}
+![Visit of Pope John Paul II to Maracaibo](../images/papa-juan-pablo-ii-1985.jpg){group="gallery-en" description="January 1985: Rector Dr. José Chiquinquirá Ferrer welcoming Pope John Paul II on behalf of La Universidad del Zulia during the historic papal visit to Maracaibo."}
+
+::: {.photo-meta}
+[January 1985]{.photo-year}
+**Visit of Pope John Paul II**
+Representing the LUZ university community during the papal visit to Maracaibo.
+:::
+:::
+
+::: {.photo-card}
+![Presiding over a LUZ Commencement Ceremony](../images/acto-grado-luz.jpg){group="gallery-en" description="Conferring degrees beneath the university crest during a solemn commencement ceremony at La Universidad del Zulia."}
+
+::: {.photo-meta}
+[1984–1988]{.photo-year}
+**LUZ Commencement Ceremony**
+Conferring academic hoods and diplomas beneath the LUZ crest.
+:::
+:::
+
+::: {.photo-card}
+![Technical Conference with Dr. S. M. Farouq Ali](../images/congreso-farouq-ali.jpg){group="gallery-en" description="Archival photograph alongside his doctoral mentor and thermal recovery pioneer Dr. S. M. Farouq Ali (at the podium), while Dr. Ferrer takes notes at the technical table."}
+
+::: {.photo-meta}
+[Technical Archive]{.photo-year}
+**With Dr. S. M. Farouq Ali**
+Sharing a technical conference session with his Penn State doctoral advisor.
+:::
+:::
+
+::: {.photo-card}
+![Founding Members of ANIH](../images/anih-miembros-fundadores.jpg){group="gallery-en" description="Founding Members of Venezuela's National Academy of Engineering and Habitat (ANIH) at the Palacio de las Academias in Caracas. Dr. Ferrer (Chair V) stands on the far left of the second row."}
+
+::: {.photo-meta}
+[National Academy]{.photo-year}
+**Founding Members of ANIH**
+At the Palacio de las Academias in Caracas, where he held Chair V.
+:::
+:::
+
+::: {.photo-card .press-fit}
+![SAPLEZ Award — Diario Versión Final](../images/premio-saplez-prensa.png){group="gallery-en" description="Feature interview by Ernesto Vera in Diario Versión Final marking the presentation of the SAPLEZ Award by Zulia's Little League Directorate for his leadership in JUVINES, the 1989 Bolivarian Games, 1995 Little League, and Maracaibo '98."}
+
+::: {.photo-meta}
+[2009 · Regional Press]{.photo-year}
+**SAPLEZ Award (*Diario Versión Final*)**
+“What matters most about sports is not living longer, but living better.”
+:::
+:::
+
+::: {.photo-card}
+![Inaugural SVIP Award Ceremony (2022)](../images/premio-svip-2022.jpg){group="gallery-en" description="November 17, 2022: Dr. José Chiquinquirá Ferrer with his wife Magdalena and son Juan Carlos joining from Monterrey for the inaugural edition of the SVIP 'Dr. José Chiquinquirá Ferrer' Honorary Award for Academic Merit."}
+
+::: {.photo-meta}
+[November 17, 2022]{.photo-year}
+**Inaugural SVIP Honorary Award**
+With Magdalena and Juan Carlos during the virtual SVIP ceremony.
+:::
+:::
+
+:::
+
+## Roots & Family Memory
+
+::: {.photo-grid}
+
+::: {.photo-card .portrait-fit}
+![Rafael Ferrer, his father](../images/padres-rafael-ferrer.jpg){group="gallery-en" description="Archival family portrait of Rafael Ferrer, father of José Chiquinquirá Ferrer González."}
+
+::: {.photo-meta}
+[Origins · Zulia]{.photo-year}
+**Rafael Ferrer**
+Archival portrait of his father, anchor of his Zulian roots.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![Ángela González de Ferrer, his mother](../images/padres-angela-gonzalez.jpg){group="gallery-en" description="Archival family portrait of Ángela González de Ferrer, his mother, who named him 'Chiquinquirá' because he was born on December 8, the Feast of the Immaculate Conception."}
+
+::: {.photo-meta}
+[Origins · Zulia]{.photo-year}
+**Ángela González de Ferrer**
+Archival portrait of his mother, to whom he remained deeply devoted.
+:::
+:::
+
+::: {.photo-card}
+![70th Birthday Celebration with Family](../images/cumpleanos-70-familia-2008.jpg){group="gallery-en" description="December 2008: Celebrating 'Chinco' Ferrer's 70th birthday alongside his wife Magdalena Beatriz Paris de Ferrer and their three children: Juan Carlos, Mónica Beatriz, and José Rafael."}
+
+::: {.photo-meta}
+[December 2008]{.photo-year}
+**70th Birthday Celebration**
+With Magdalena and their three children: Juan Carlos, Mónica Beatriz, and José Rafael.
+:::
+:::
+
+::: {.photo-card}
+![Dancing with Magdalena](../images/chinco-magdalena-baile.jpg){group="gallery-en" description="A candid, joyful moment dancing together with his wife, Magdalena Beatriz Paris de Ferrer."}
+
+::: {.photo-meta}
+[Family Life]{.photo-year}
+**With Magdalena**
+A spontaneous moment of dancing, laughter, and warmth.
+:::
+:::
+
+::: {.photo-card}
+![Family Christmas Gathering (2006)](../images/navidad-familia-2006.jpg){group="gallery-en" description="December 2006: Christmas gathering at home with Magdalena, Mónica, and extended family."}
+
+::: {.photo-meta}
+[December 2006]{.photo-year}
+**Family Christmas**
+Celebrating the December holidays together at home.
+:::
+:::
+
+::: {.photo-card}
+![Warm smiles at a family gathering](../images/chinco-familia-sonrisa-1.jpg){group="gallery-en" description="Sharing warm laughter during a family reunion."}
+
+::: {.photo-meta}
+[Family Memory]{.photo-year}
+**Shared Joy**
+His approachable warmth at a family gathering.
+:::
+:::
+
+::: {.photo-card}
+![Sharing smiles in family](../images/chinco-familia-sonrisa-2.jpg){group="gallery-en" description="Another cherished snapshot of laughter and affection among family."}
+
+::: {.photo-meta}
+[Family Memory]{.photo-year}
+**Family Affection**
+Warm smiles shared during a family visit.
+:::
+:::
+
+::: {.photo-card}
+![Across Generations at the Family Table](../images/familia-generaciones.jpg){group="gallery-en" description="Gathered around the family table with Magdalena, family, and grandchildren."}
+
+::: {.photo-meta}
+[Generations]{.photo-year}
+**With Wife, Family & Grandchildren**
+Surrounded by the love of multiple generations.
+:::
+:::
+
+::: {.photo-card}
+![With José Rafael in Monterrey](../images/chinco-jose-rafael-monterrey.jpg){group="gallery-en" description="José Chiquinquirá Ferrer with his son José Rafael in Monterrey, Mexico."}
+
+::: {.photo-meta}
+[Monterrey, Mexico]{.photo-year}
+**With His Son José Rafael**
+A close portrait during his later years in Monterrey.
+:::
+:::
+
+:::
