@@ -36,12 +36,15 @@
     }
 
     var target = isEn ? (enToEs[last] || "../index.html") : (esToEn[last] || "en/index.html");
-    var links = document.querySelectorAll(
-      'a[href$="en/index.html"], a[href$="../index.html"]'
-    );
+    var links = document.querySelectorAll(".navbar a.nav-link, .nav-footer a");
     links.forEach(function (link) {
       var text = (link.textContent || "").trim().toLowerCase();
-      if (text.indexOf("english") !== -1 || text.indexOf("español") !== -1) {
+      if (
+        text === "english" ||
+        text === "español" ||
+        text === "english version" ||
+        text === "versión en español"
+      ) {
         link.setAttribute("href", target);
       }
     });

@@ -10,22 +10,34 @@ Beyond titles, offices, and publications, the truest portrait of José Chiquinqu
 ::: {.testimonial-card}
 > “To my husband, José Chiquinquirá Ferrer González, with love and admiration. Chinco: my great teacher, friend, and companion, the person who has made every day of my life better and who inspired and steadfastly supported me in writing this book. His strength of spirit, his love for study and research, and his simplicity and nobility despite so many professional achievements have been a constant example to me that goals can always be reached when one works toward them with perseverance and passion.”
 
-**Magdalena Beatriz Paris de Ferrer** {.testimonial-author}
-Dedication in her textbook *Fundamentos de Ingeniería de Yacimientos* (translated from Spanish) {.testimonial-role}
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Dedication in her textbook *Fundamentos de Ingeniería de Yacimientos* (translated from Spanish)
+:::
 :::
 
 ::: {.testimonial-card}
 > “Very special thanks to my professor, Dr. José Chiquinquirá Ferrer, whose original lecture notes on the subject—shared with his students throughout his teaching career—remain current to this day and have served as a starting point for publications by several colleagues. The desire to publicly recognize his contribution to the training of petroleum engineers was the primary motivation that led me to write this book.”
 
-**Magdalena Beatriz Paris de Ferrer** {.testimonial-author}
-Acknowledgments in *Inyección de agua y gas en yacimientos petrolíferos* (translated from Spanish) {.testimonial-role}
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Acknowledgments in *Inyección de agua y gas en yacimientos petrolíferos* (translated from Spanish)
+:::
 :::
 
 ::: {.testimonial-card}
 > “José felt tremendous joy upon receiving the news of the creation of an award dedicated to recognizing the valuable contributions of professors and scholars who inspire future generations of professionals in our field, and he is deeply moved by the honor of having this award bear his name… With the humility that has always characterized him, José accepts this recognition and shares the Board's hope that it will inspire members of the Society to pursue academic excellence for the students who will face the challenges of tomorrow.”
 
-**Magdalena Beatriz Paris de Ferrer** {.testimonial-author}
-Letter to the National Board of SVIP · Monterrey, September 12, 2022 {.testimonial-role}
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Letter to the National Board of SVIP · Monterrey, September 12, 2022
+:::
 :::
 
 ::: {.featured-figure}
@@ -49,48 +61,76 @@ Tributes published in the official SVIP bulletin ***Guanoco* No. 74** (December 
 ::: {.testimonial-card}
 > “It bears the name of today's finest exponent of the exceptional talent of Venezuelan Petroleum Engineers; José Chiquinquirá Ferrer—Chinco to his friends and students—belongs in the class of the very best. I can only think of Jones Parra as standing at that same level of academic excellence.”
 
-**Eng. Martín Essenfeld** {.testimonial-author}
-Professor at Universidad Central de Venezuela (UCV) & inaugural laureate of the “Dr. José Chiquinquirá Ferrer” Award (2022) {.testimonial-role}
+::: {.testimonial-author}
+Eng. Martín Essenfeld
+:::
+::: {.testimonial-role}
+Professor at Universidad Central de Venezuela (UCV) & inaugural laureate of the “Dr. José Chiquinquirá Ferrer” Award (2022)
+:::
 :::
 
 ::: {.testimonial-card}
 > “I was his student and watched him serve with wisdom and remarkable judgment across every position he held in university governance, all the way to becoming Rector of our illustrious and beloved LUZ.”
 
-**Eng. Rafael D'Elia** {.testimonial-author}
-Professor at Universidad de Oriente (UDO), former LUZ student & 2022 SVIP Award laureate {.testimonial-role}
+::: {.testimonial-author}
+Eng. Rafael D'Elia
+:::
+::: {.testimonial-role}
+Professor at Universidad de Oriente (UDO), former LUZ student & 2022 SVIP Award laureate
+:::
 :::
 
 ::: {.testimonial-card}
 > “His humility, his sharp humor, his passion for teaching, his integrity as a human being, and above all, his love for his family.”
 
-**Eng. Javier A. Rodríguez Rubio** {.testimonial-author}
-Mentee since 2009 and promoter of the SVIP Honorary Award {.testimonial-role}
+::: {.testimonial-author}
+Eng. Javier A. Rodríguez Rubio
+:::
+::: {.testimonial-role}
+Mentee since 2009 and promoter of the SVIP Honorary Award
+:::
 :::
 
 ::: {.testimonial-card}
 > “…all of them linked to that vital cause of education and to Chinco—which is to say the very same thing.”
 
-**Eng. Emilio Guerra Sambrano** {.testimonial-author}
-President of the Venezuelan Society of Petroleum Engineers (SVIP) {.testimonial-role}
+::: {.testimonial-author}
+Eng. Emilio Guerra Sambrano
+:::
+::: {.testimonial-role}
+President of the Venezuelan Society of Petroleum Engineers (SVIP)
+:::
 :::
 
 ::: {.testimonial-card}
 > “I first met young student Ferrer in 1963 when he did an internship with Shell at the La Concepción oilfield, where I served as Chief District Engineer.”
 
-**Eng. Richard Corrie** {.testimonial-author}
-Former Chair of the UCV School of Petroleum Engineering & Past President of SVIP {.testimonial-role}
+::: {.testimonial-author}
+Eng. Richard Corrie
+:::
+::: {.testimonial-role}
+Former Chair of the UCV School of Petroleum Engineering & Past President of SVIP
+:::
 :::
 
 ::: {.testimonial-card}
 > “Chinco was leaving just as we were arriving. I bought his car—a classic red manual-transmission '68 Mustang.”
 
-**Dr. Paúl Esqueda** {.testimonial-author}
-Professor Emeritus, The Pennsylvania State University {.testimonial-role}
+::: {.testimonial-author}
+Dr. Paúl Esqueda
+:::
+::: {.testimonial-role}
+Professor Emeritus, The Pennsylvania State University
+:::
 :::
 
 ::: {.testimonial-card}
 > “Dr. Ferrer is a paradigm of generously sharing his vast knowledge, stimulating research, and passing it on from generation to generation, leaving a lasting mark on the paths of those he mentored.”
 
-**National Board of Directors, SVIP** {.testimonial-author}
-Charter of the “Dr. José Chiquinquirá Ferrer” Honorary Award for Academic Merit (August 30, 2022) {.testimonial-role}
+::: {.testimonial-author}
+National Board of Directors, SVIP
+:::
+::: {.testimonial-role}
+Charter of the “Dr. José Chiquinquirá Ferrer” Honorary Award for Academic Merit (August 30, 2022)
+:::
 :::

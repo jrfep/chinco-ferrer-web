@@ -10,22 +10,34 @@ Más allá de los títulos, cargos y publicaciones, el retrato más fiel de Jos�
 ::: {.testimonial-card}
 > «A mi esposo, José Chiquinquirá Ferrer González, con amor y admiración. Chinco: mi gran maestro, amigo y compañero, la persona que ha hecho mejor cada día de mi vida y quien me inspiró y apoyó decididamente para escribir este libro. Su fortaleza de espíritu, su amor al estudio y la investigación, su sencillez y nobleza a pesar de los muchos éxitos profesionales, han sido para mí un permanente ejemplo de que siempre es posible alcanzar las metas cuando se trabaja por ellas con perseverancia y pasión.»
 
-**Magdalena Beatriz Paris de Ferrer** {.testimonial-author}
-Dedicatoria de su libro *Fundamentos de Ingeniería de Yacimientos* {.testimonial-role}
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Dedicatoria de su libro *Fundamentos de Ingeniería de Yacimientos*
+:::
 :::
 
 ::: {.testimonial-card}
 > «Gracias muy especiales a mi profesor el Dr. José Chiquinquirá Ferrer, cuyas Notas originales sobre el tema, difundidas entre sus alumnos durante su ejercicio de la docencia, aún continúan vigentes y han servido de punto de partida para publicaciones de algunos colegas. El deseo de reconocer públicamente su aporte a la formación de los ingenieros de petróleo, fue la principal motivación que me indujo a escribir este libro.»
 
-**Magdalena Beatriz Paris de Ferrer** {.testimonial-author}
-Agradecimientos de *Inyección de agua y gas en yacimientos petrolíferos* {.testimonial-role}
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Agradecimientos de *Inyección de agua y gas en yacimientos petrolíferos*
+:::
 :::
 
 ::: {.testimonial-card}
 > «A José le dio mucha alegría recibir la noticia de la creación de un premio dedicado a reconocer el valioso aporte de profesores y académicos para inspirar a las futuras generaciones de profesionales en nuestra área, y se siente profundamente conmovido por el honor de que dicho premio lleve su nombre… Con la humildad que siempre le ha caracterizado, José acepta este reconocimiento y comparte con los miembros de la Junta Directiva el deseo de que esta distinción inspire a los miembros de la Sociedad a buscar la excelencia en el área académica para inspirar a los estudiantes que afrontarán los retos del futuro.»
 
-**Magdalena Beatriz Paris de Ferrer** {.testimonial-author}
-Carta a la Junta Directiva Nacional de la SVIP · Monterrey, 12 de septiembre de 2022 {.testimonial-role}
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Carta a la Junta Directiva Nacional de la SVIP · Monterrey, 12 de septiembre de 2022
+:::
 :::
 
 ::: {.featured-figure}
@@ -49,48 +61,76 @@ Los testimonios recogidos en el boletín oficial ***Guanoco* N.º 74** (Sociedad
 ::: {.testimonial-card}
 > «Lleva el nombre del mejor exponente actual del excepcional talento de los Ingenieros de Petróleo Venezolanos; José Chiquinquirá Ferrer, Chinco para sus amigos y alumnos, está en la clase de los mejores. Solo puedo pensar en Jones Parra para estar en ese mismo nivel de excelencia académica.»
 
-**Ing. Martín Essenfeld** {.testimonial-author}
-Catedrático de la UCV y primer laureado del Premio «Dr. José Chiquinquirá Ferrer» (2022) {.testimonial-role}
+::: {.testimonial-author}
+Ing. Martín Essenfeld
+:::
+::: {.testimonial-role}
+Catedrático de la UCV y primer laureado del Premio «Dr. José Chiquinquirá Ferrer» (2022)
+:::
 :::
 
 ::: {.testimonial-card}
 > «Fui su alumno y lo vi ejercer con sabiduría y muy buen tino las diversas posiciones que ocupó en la jerarquía universitaria hasta ser rector de nuestra ilustre y querida LUZ.»
 
-**Ing. Rafael D'Elia** {.testimonial-author}
-Profesor de la Universidad de Oriente (UDO), exalumno de LUZ y laureado del Premio SVIP (2022) {.testimonial-role}
+::: {.testimonial-author}
+Ing. Rafael D'Elia
+:::
+::: {.testimonial-role}
+Profesor de la Universidad de Oriente (UDO), exalumno de LUZ y laureado del Premio SVIP (2022)
+:::
 :::
 
 ::: {.testimonial-card}
 > «Su humildad, su inteligente humor, su pasión por enseñar, su integridad como ser humano y, sobre todo, amor a su familia.»
 
-**Ing. Javier A. Rodríguez Rubio** {.testimonial-author}
-Discípulo desde 2009 e impulsor del Premio Honorífico SVIP {.testimonial-role}
+::: {.testimonial-author}
+Ing. Javier A. Rodríguez Rubio
+:::
+::: {.testimonial-role}
+Discípulo desde 2009 e impulsor del Premio Honorífico SVIP
+:::
 :::
 
 ::: {.testimonial-card}
 > «…todos ligados a ese tema tan vital como la educación y al Chinco, que es como decir lo mismo.»
 
-**Ing. Emilio Guerra Sambrano** {.testimonial-author}
-Presidente de la Sociedad Venezolana de Ingenieros de Petróleo (SVIP) {.testimonial-role}
+::: {.testimonial-author}
+Ing. Emilio Guerra Sambrano
+:::
+::: {.testimonial-role}
+Presidente de la Sociedad Venezolana de Ingenieros de Petróleo (SVIP)
+:::
 :::
 
 ::: {.testimonial-card}
 > «Yo conocí al Bachiller Ferrer en 1963 cuando hizo una pasantía en la Shell en el campo petrolero La Concepción, donde yo trabajaba como Ingeniero Jefe del Distrito La Concepción.»
 
-**Ing. Richard Corrie** {.testimonial-author}
-Exdirector de la Escuela de Petróleo de la UCV y expresidente de la SVIP {.testimonial-role}
+::: {.testimonial-author}
+Ing. Richard Corrie
+:::
+::: {.testimonial-role}
+Exdirector de la Escuela de Petróleo de la UCV y expresidente de la SVIP
+:::
 :::
 
 ::: {.testimonial-card}
 > «Chinco se iba y nosotros llegábamos. Yo le compré su carro (Mustang 68 rojo, sincrónico, un clásico).»
 
-**Dr. Paúl Esqueda** {.testimonial-author}
-Profesor Emérito, The Pennsylvania State University (recordando el relevo de becarios venezolanos en Penn State) {.testimonial-role}
+::: {.testimonial-author}
+Dr. Paúl Esqueda
+:::
+::: {.testimonial-role}
+Profesor Emérito, The Pennsylvania State University (recordando el relevo de becarios venezolanos en Penn State)
+:::
 :::
 
 ::: {.testimonial-card}
 > «El Dr. Ferrer es un paradigma del compartir con generosidad sus amplios conocimientos, de estimular actividades investigativas y de promover su transmisión de generación en generación, ejerciendo sobre ellos un impacto significativo en su devenir posterior.»
 
-**Junta Directiva Nacional de la SVIP** {.testimonial-author}
-Reglamento del Premio Honorífico «Dr. José Chiquinquirá Ferrer» al Mérito Académico (30 de agosto de 2022) {.testimonial-role}
+::: {.testimonial-author}
+Junta Directiva Nacional de la SVIP
+:::
+::: {.testimonial-role}
+Reglamento del Premio Honorífico «Dr. José Chiquinquirá Ferrer» al Mérito Académico (30 de agosto de 2022)
+:::
 :::
