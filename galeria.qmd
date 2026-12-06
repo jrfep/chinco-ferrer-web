@@ -139,7 +139,7 @@ Encuentro decembrino compartiendo en el hogar.
 :::
 
 ::: {.photo-card}
-![Sonrisas en reunión familiar](images/chinco-familia-sonrisa-1.jpg){group="galeria" description="Compartiendo una gran sonrisa en reunión familiar."}
+![Sonrisas en reunión familiar](images/chinco-familia-sonrisa-1.jpg){group="galeria" description="Compartiendo una gran sonrisa junto a su hermano menor Oscar."}
 
 ::: {.photo-meta}
 [Memoria familiar]{.photo-year}
@@ -149,7 +149,7 @@ Su carácter afable y cercano en un reencuentro familiar.
 :::
 
 ::: {.photo-card}
-![Encuentro familiar con su hermana](images/chinco-familia-sonrisa-2.jpg){group="galeria" description="Otro instante entrañable de sonrisas y afecto en familia."}
+![Encuentro familiar con su hermana](images/chinco-familia-sonrisa-2.jpg){group="galeria" description="Otro instante entrañable de sonrisas y afecto junto a su hermana Amelia."}
 
 ::: {.photo-meta}
 [Memoria familiar]{.photo-year}
@@ -159,12 +159,23 @@ Compartiendo sonrisas en reunión familiar.
 :::
 
 ::: {.photo-card}
-![Mesa familiar entre generaciones](images/familia-generaciones.jpg){group="galeria" description="Compartiendo alrededor de la mesa junto a Magdalena, hijas y nietos."}
+![Mesa familiar entre generaciones](images/familia-generaciones.jpg){group="galeria" description="Compartiendo alrededor de la mesa junto a Magdalena, su hija Mónica Beatriz, su nuera Ada Yelitza y sus nietos Alejandra Beatriz y Gabriel Chiquinquirá."}
 
 ::: {.photo-meta}
 [Generaciones]{.photo-year}
 **Con esposa, hijas y nietos**
 Rodeado del cariño de varias generaciones de la familia.
+:::
+:::
+
+
+::: {.photo-card}
+![En la graduación de doctorado de José Rafael](images/chinco-graduacion-jose-rafael.JPG){group="galeria" description="Celebrando la obtención del título de Doctorado en Ciencias de su hijo José Rafael."}
+
+::: {.photo-meta}
+[Altos de Pipe, Venezuela]{.photo-year}
+**Junto a José Rafael**
+Los dos Drs. José Ferrer de la familia.
 :::
 :::
 
