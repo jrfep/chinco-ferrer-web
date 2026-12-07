@@ -90,10 +90,43 @@ Chronology from 1938 to 2026, honors and eponyms—including the SVIP Academic A
 ::: {.contact-card}
 ### Help Keep His Memory Alive
 
-This memorial website is curated and maintained by **José Rafael Ferrer-Paris** (Dr. Ferrer's son). If you shared classrooms, projects, sports venues, or friendship with “Chinco” and would like to contribute photographs, documents, dates, or testimonials to enrich this archive, your message is warmly welcome.
+This memorial website is curated and maintained by **José Rafael Ferrer-Paris** (Dr. Ferrer's son). If you shared classrooms, projects, sports venues, or friendship with “Chinco” and would like to share memories, historical details, testimonials, or arrange to contribute photographs or documents to this archive, please use the form below.
 
-::: {.contact-actions}
-[Send an email](mailto:jr.ferrer.paris@gmail.com?subject=Contribution%20to%20Jos%C3%A9%20Chiquinquir%C3%A1%20Ferrer%20Archive){.contact-btn}
-[View GitHub repository](https://github.com/jrfep/chinco-ferrer-web){.contact-btn .contact-btn-outline}
-:::
+```{=html}
+<form name="contact-en" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="memorial-form" data-sending="Sending message..." data-success="Thank you very much for your message. I will review it and reply shortly." data-error="Unable to send your message right now. Please try again later.">
+  <input type="hidden" name="form-name" value="contact-en" />
+  <input type="hidden" name="subject" value="New message for José Chiquinquirá Ferrer Archive (%{submissionId})" />
+  <p class="honeypot-field">
+    <label>Do not fill this out: <input name="bot-field" /></label>
+  </p>
+
+  <div class="memorial-form-grid">
+    <div class="form-group">
+      <label for="en-name">Full name *</label>
+      <input id="en-name" type="text" name="name" required autocomplete="name" placeholder="Your name" />
+    </div>
+    <div class="form-group">
+      <label for="en-email">Email address *</label>
+      <input id="en-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" />
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="en-relation">Connection or relationship (optional)</label>
+    <input id="en-relation" type="text" name="relationship" placeholder="e.g., former LUZ student, PDVSA/CEPET colleague, family friend, sports organization..." />
+  </div>
+
+  <div class="form-group">
+    <label for="en-message">Message, memory, or contribution *</label>
+    <textarea id="en-message" name="message" required placeholder="Share a memory, historical detail, correction, or let me know if you have photos or documents to contribute."></textarea>
+  </div>
+
+  <div class="memorial-form-footer">
+    <button type="submit">Send message</button>
+    <p class="memorial-form-note">You may also contribute via the <a href="https://github.com/jrfep/chinco-ferrer-web" target="_blank" rel="noopener">GitHub repository</a>.</p>
+  </div>
+
+  <div class="form-status" role="status" aria-live="polite"></div>
+</form>
+```
 :::

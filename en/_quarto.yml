@@ -65,3 +65,4 @@ format:
     include-after-body:
       text: |
         <script src="../scripts/lang-switch.js"></script>
+        <script src="../scripts/contact-form.js"></script>

@@ -23,9 +23,10 @@ quarto render
 echo "==> Rendering English site (en/ -> _site/en/)..."
 quarto render en
 
-# Ensure shared images and language-switch script are present at _site root
+# Ensure shared images and scripts are present at _site root
 mkdir -p _site/images _site/scripts
 cp -R images/. _site/images/
 cp scripts/lang-switch.js _site/scripts/lang-switch.js
+cp scripts/contact-form.js _site/scripts/contact-form.js
 
 echo "==> Build complete! Output ready in _site/"

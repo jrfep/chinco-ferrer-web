@@ -11,6 +11,7 @@ project:
   resources:
     - images/**
     - scripts/lang-switch.js
+    - scripts/contact-form.js
 
 lang: es
 
@@ -68,3 +69,4 @@ format:
     include-after-body:
       text: |
         <script src="scripts/lang-switch.js"></script>
+        <script src="scripts/contact-form.js"></script>
