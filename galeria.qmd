@@ -278,7 +278,7 @@ Compartiendo con su hermana Amelia y sus hermanos en reunión familiar.
 ![Mesa familiar entre generaciones](images/familia-generaciones.jpg){group="galeria" description="Compartiendo alrededor de la mesa junto a Magdalena, su hija Mónica Beatriz, su nuera Ada Yelitza y sus nietos Alejandra Beatriz y Gabriel Chiquinquirá."}
 
 ::: {.photo-meta}
-[Generaciones]{.photo-year}
+[Bogotá, Colombia en 2019]{.photo-year}
 **Con esposa, hijas y nietos**
 Con Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz y Gabriel Chiquinquirá.
 :::
@@ -288,7 +288,7 @@ Con Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz y Gabriel Chiquin
 ![En la graduación de doctorado de José Rafael](images/chinco-graduacion-jose-rafael.JPG){group="galeria" description="Celebrando la obtención del título de Doctorado en Ciencias de su hijo José Rafael en Altos de Pipe, Venezuela: los dos doctores José Ferrer de la familia."}
 
 ::: {.photo-meta}
-[Altos de Pipe, Venezuela]{.photo-year}
+[Altos de Pipe, Venezuela en 2009]{.photo-year}
 **Graduación doctoral de José Rafael**
 Los dos Drs. José Ferrer de la familia.
 :::
@@ -298,7 +298,7 @@ Los dos Drs. José Ferrer de la familia.
 ![Junto a José Rafael en Monterrey](images/chinco-jose-rafael-monterrey.jpg){group="galeria" description="José Chiquinquirá Ferrer junto a su hijo José Rafael en Monterrey, México."}
 
 ::: {.photo-meta}
-[Monterrey, México]{.photo-year}
+[Monterrey, México en 2025]{.photo-year}
 **Con su hijo José Rafael**
 Un retrato cercano durante su etapa en Monterrey.
 :::

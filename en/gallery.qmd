@@ -278,7 +278,7 @@ Together with his sister Amelia and brothers at a family gathering.
 ![Across Generations at the Family Table](../images/familia-generaciones.jpg){group="gallery-en" description="Gathered around the family table with Magdalena, his daughter Mónica Beatriz, his daughter-in-law Ada Yelitza, and his grandchildren Alejandra Beatriz and Gabriel Chiquinquirá."}
 
 ::: {.photo-meta}
-[Generations]{.photo-year}
+[Bogotá, Colombia 2019]{.photo-year}
 **Across Generations**
 With Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz, and Gabriel Chiquinquirá.
 :::
@@ -288,7 +288,7 @@ With Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz, and Gabriel Chi
 ![At José Rafael's Ph.D. Graduation](../images/chinco-graduacion-jose-rafael.JPG){group="gallery-en" description="Celebrating his son José Rafael earning his Doctor of Science degree in Altos de Pipe, Venezuela—the two Drs. José Ferrer in the family."}
 
 ::: {.photo-meta}
-[Altos de Pipe, Venezuela]{.photo-year}
+[Altos de Pipe, Venezuela 2009]{.photo-year}
 **José Rafael's Doctoral Graduation**
 The two Drs. José Ferrer in the family.
 :::
@@ -298,7 +298,7 @@ The two Drs. José Ferrer in the family.
 ![With José Rafael in Monterrey](../images/chinco-jose-rafael-monterrey.jpg){group="gallery-en" description="José Chiquinquirá Ferrer with his son José Rafael in Monterrey, Mexico."}
 
 ::: {.photo-meta}
-[Monterrey, Mexico]{.photo-year}
+[Monterrey, Mexico 2025]{.photo-year}
 **With His Son José Rafael**
 A close portrait during his later years in Monterrey.
 :::
