@@ -42,8 +42,10 @@ website:
     foreground: "#E6E2DA"
     left: |
       **In loving memory of José Chiquinquirá “Chinco” Ferrer González (1938–2026)**
-    right: |
-      Family Biographical Archive · [Versión en español](../index.html)
+      Maintained by José Rafael Ferrer-Paris · [Contact & contributions](index.qmd#contact-and-contributions)
+    center: |
+      [Versión en español](../index.html) · [GitHub repository](https://github.com/jrfep/chinco-ferrer-web)
+    right: ""
 
 format:
   html:

@@ -1,16 +1,46 @@
 ---
 title: "Galería fotográfica"
-subtitle: "Archivo histórico, institucional y memoria familiar · Haga clic en cualquier fotografía para ampliarla"
+subtitle: "Archivo histórico, institucional, recuerdos y memoria familiar · Haga clic en cualquier imagen para ampliarla"
 toc: true
 ---
 
 ::: {.callout-note appearance="simple"}
-Haga clic sobre cualquiera de las fotografías para abrirla a pantalla completa con su descripción detallada y navegar con las flechas del teclado.
+Haga clic sobre cualquiera de las fotografías para abrirla a pantalla completa con su descripción detallada y navegar con las flechas del teclado. Si posee fotografías adicionales de alguna etapa de su vida y desea compartirlas, puede hacerlo desde la [sección de contacto](index.qmd#contacto-y-aportes).
 :::
 
-## Vida académica, institucional y reconocimientos
+## Formación, vida universitaria y rectorado
 
 ::: {.photo-grid}
+
+::: {.photo-card}
+![Estudiando en un chinchorro](images/chinco-estudiante.jpeg){group="galeria" description="Fotografía juvenil de José Chiquinquirá «Chinco» Ferrer estudiando con una sonrisa desde un chinchorro, fiel reflejo de su amor por el estudio y su buen humor."}
+
+::: {.photo-meta}
+[Etapa estudiantil]{.photo-year}
+**Estudiando en chinchorro**
+Un retrato juvenil que refleja su entusiasmo constante por el aprendizaje.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![Graduación universitaria junto a su madre Ángela](images/chinco-graduacion.jpeg){group="galeria" description="José Chiquinquirá Ferrer en su graduación universitaria en La Universidad del Zulia junto a su madre, Ángela Antonia González de Ferrer, cuya convicción en el poder transformador de la educación impulsó a sus hijos hacia la universidad."}
+
+::: {.photo-meta}
+[Graduación en LUZ]{.photo-year}
+**Graduación junto a su madre Ángela**
+Primer universitario de la familia, acompañado por quien hizo de la educación una meta irrenunciable.
+:::
+:::
+
+::: {.photo-card}
+![Estudios de Maestría en Penn State](images/chinco-penn-state-maestria.jpg){group="galeria" description="José Chiquinquirá Ferrer frente a su máquina de escribir y textos técnicos durante sus estudios de Maestría en The Pennsylvania State University (Penn State), en el apartamento que compartía con su compañero de postgrado Luis Urdaneta."}
+
+::: {.photo-meta}
+[1966–1967 · Penn State]{.photo-year}
+**Maestría en Pensilvania**
+En su escritorio de estudio, en el apartamento compartido con su compañero Luis Urdaneta.
+:::
+:::
 
 ::: {.photo-card .portrait-fit}
 ![Rector de La Universidad del Zulia](images/rector-luz-toga.jpg){group="galeria" description="El Dr. José Chiquinquirá Ferrer González portando la toga y la medalla rectoral de La Universidad del Zulia durante su gestión como duodécimo rector (1984–1988), el primer ingeniero en dirigir la institución."}
@@ -19,6 +49,16 @@ Haga clic sobre cualquiera de las fotografías para abrirla a pantalla completa 
 [1984–1988]{.photo-year}
 **Duodécimo Rector de LUZ**
 Con toga académica y medalla rectoral de La Universidad del Zulia.
+:::
+:::
+
+::: {.photo-card}
+![Autoridades de LUZ en solemne acto de grado](images/acto-grado-luz.jpg){group="galeria" description="El Rector José Chiquinquirá Ferrer González (con la medalla rectoral tricolor) junto a autoridades universitarias y decanos durante un solemne acto de grado en La Universidad del Zulia."}
+
+::: {.photo-meta}
+[1984–1988 · LUZ]{.photo-year}
+**Autoridades en acto de grado**
+Acompañado por integrantes del equipo directivo y decanos de LUZ en toga académica.
 :::
 :::
 
@@ -32,15 +72,21 @@ Representando a la comunidad universitaria de LUZ durante la visita papal.
 :::
 :::
 
-::: {.photo-card}
-![Presidiendo un acto de grado en LUZ](images/acto-grado-luz.jpg){group="galeria" description="Solemne acto de grado en La Universidad del Zulia, bajo el escudo institucional, durante la gestión rectoral del Dr. Ferrer."}
+::: {.photo-card .press-fit}
+![Afiche «¡Hazlo por LUZ!» — Sorteo Especial Universitario](images/afiche-promocion-fondos-luz.jpeg){group="galeria" description="Afiche promocional del Sorteo Especial Universitario en alianza con la Lotería del Zulia («¡Hazlo por LUZ! — Luz ilumina desde el Zulia a toda Venezuela»), impulsado durante el rectorado de José Ch. Ferrer para recaudar fondos destinados a mejorar las bibliotecas e instalaciones deportivas de la universidad."}
 
 ::: {.photo-meta}
-[1984–1988]{.photo-year}
-**Solemne acto de grado en LUZ**
-Imposición de medallas y títulos universitarios bajo el escudo de LUZ.
+[1984–1988 · Campaña institucional]{.photo-year}
+**«¡Hazlo por LUZ!» (Lotería del Zulia)**
+Sorteo especial universitario a beneficio de las bibliotecas e instalaciones deportivas de LUZ.
 :::
 :::
+
+:::
+
+## Industria petrolera, deporte y reconocimientos
+
+::: {.photo-grid}
 
 ::: {.photo-card}
 ![Congreso técnico con el Dr. S. M. Farouq Ali](images/congreso-farouq-ali.jpg){group="galeria" description="Fotografía de archivo junto a su tutor doctoral y maestro en recuperación térmica, el Dr. S. M. Farouq Ali (en el podio), mientras el Dr. Ferrer toma notas en la mesa técnica."}
@@ -52,6 +98,16 @@ Compartiendo mesa técnica con su tutor doctoral en Penn State y colega de inves
 :::
 :::
 
+::: {.photo-card .contain-fit}
+![Tarjeta de Gerente Región Occidente del CEPET](images/chinco-gerente-cepet.jpg){group="galeria" description="Tarjeta institucional de José Ch. Ferrer G. como Gerente de la Región Occidente del CEPET (Centro de Formación y Adiestramiento de Petróleos de Venezuela y sus Filiales), en la Costa Oriental del Lago, Cabimas, estado Zulia."}
+
+::: {.photo-meta}
+[1987–1995 · PDVSA / CEPET]{.photo-year}
+**Gerente Región Occidente del CEPET**
+Tarjeta institucional de su gestión al frente de la formación petrolera en Occidente.
+:::
+:::
+
 ::: {.photo-card}
 ![Miembros Fundadores de la ANIH](images/anih-miembros-fundadores.jpg){group="galeria" description="Miembros Fundadores de la Academia Nacional de la Ingeniería y el Hábitat (ANIH) reunidos en el Paraninfo del Palacio de las Academias en Caracas. El Dr. Ferrer (Sillón V) aparece de pie en la segunda fila, extremo izquierdo."}
 
@@ -59,6 +115,26 @@ Compartiendo mesa técnica con su tutor doctoral en Penn State y colega de inves
 [Academia Nacional]{.photo-year}
 **Miembros Fundadores de la ANIH**
 En el Palacio de las Academias (Caracas), donde ocupó el Sillón V como Individuo de Número.
+:::
+:::
+
+::: {.photo-card .contain-fit}
+![Pelota autografiada — Bicampeones de Béisbol JUVINES 1985 y 1987](images/memento-beisbol-juvines.jpg){group="galeria" description="Pelota de béisbol autografiada por el equipo de LUZ —bicampeones universitarios de los JUVINES 1985 y 1987 bajo la dirección del mánager Luis Marín— con dedicatoria especial: «Para el ciudadano Rector de LUZ José 'Chinco' Ferrer»."}
+
+::: {.photo-meta}
+[1985 y 1987 · JUVINES]{.photo-year}
+**Bicampeones de Béisbol de LUZ**
+Pelota autografiada dedicada al Rector «Chinco» Ferrer por la novena bicampeona de LUZ.
+:::
+:::
+
+::: {.photo-card .contain-fit}
+![Orden Mérito Deportivo «Miguel Sanabria I.» — FEVEDES](images/memento-orden-miguel-sanabria.JPG){group="galeria" description="Insignia de la Orden Mérito Deportivo «Miguel Sanabria I.», conferida por la Federación Venezolana Deportiva de Educación Superior (FEVEDES) en reconocimiento a su decidido impulso al deporte universitario."}
+
+::: {.photo-meta}
+[Deporte universitario · FEVEDES]{.photo-year}
+**Orden «Miguel Sanabria I.»**
+Distinción al mérito deportivo universitario otorgada por FEVEDES.
 :::
 :::
 
@@ -89,22 +165,52 @@ Acompañado por Magdalena y Juan Carlos durante la ceremonia virtual de la SVIP.
 ::: {.photo-grid}
 
 ::: {.photo-card .portrait-fit}
-![Rafael Ferrer, su padre](images/padres-rafael-ferrer.jpg){group="galeria" description="Retrato familiar de Rafael Ferrer, padre de José Chiquinquirá Ferrer González."}
+![Rafael Augusto Ferrer Morales, su padre](images/padres-rafael-ferrer.jpg){group="galeria" description="Retrato familiar de Rafael Augusto Ferrer Morales (1915–1971), padre de José Chiquinquirá Ferrer González."}
 
 ::: {.photo-meta}
 [Orígenes · Zulia]{.photo-year}
-**Rafael Ferrer**
-Retrato de archivo de su padre, pilar de sus raíces zulianas.
+**Rafael Augusto Ferrer Morales**
+Retrato de archivo de su padre (1915–1971), pilar de sus raíces zulianas.
 :::
 :::
 
 ::: {.photo-card .portrait-fit}
-![Ángela González de Ferrer, su madre](images/padres-angela-gonzalez.jpg){group="galeria" description="Retrato familiar de Ángela González de Ferrer, su madre, quien eligió llamarlo «Chiquinquirá» por haber nacido el 8 de diciembre, día de la Purísima Virgen María."}
+![Ángela Antonia González de Ferrer, su madre](images/padres-angela-gonzalez.jpg){group="galeria" description="Retrato familiar de Ángela Antonia González de Ferrer (1919–1997), su madre, ejemplo de trabajo, fe mariana y convicción absoluta en el valor de la educación."}
 
 ::: {.photo-meta}
 [Orígenes · Zulia]{.photo-year}
-**Ángela González de Ferrer**
-Retrato de archivo de su madre, a quien siempre estuvo profundamente unido.
+**Ángela Antonia González de Ferrer**
+Retrato de archivo de su madre (1919–1997), motor incansable de los estudios de sus hijos.
+:::
+:::
+
+::: {.photo-card}
+![El primer carro de Chinco y su hermano Euclides](images/primer-carro-calle-venezuela.jpg){group="galeria" description="Fotografía de archivo al final de la calle Venezuela (sector El Saladillo, Maracaibo): aparece el niño Euclides Ferrer junto al primer automóvil que Chinco logró adquirir gracias a su beca de la Shell. Al fondo, a la derecha, se asoma la parte posterior de la casa familiar."}
+
+::: {.photo-meta}
+[Maracaibo · Años 60]{.photo-year}
+**El primer carro y el hogar de infancia**
+Su hermano menor Euclides junto al primer carro de Chinco, al final de la calle Venezuela.
+:::
+:::
+
+::: {.photo-card}
+![Entregando el título a su hermana Amelia (1978)](images/graduacion-hermana-amelia.jpeg){group="galeria" description="Noviembre de 1978: José Chiquinquirá Ferrer, con toga académica, entrega personalmente el título universitario a su hermana Amelia Rosa en su graduación de LUZ, símbolo del camino universitario que abrió para toda su generación familiar."}
+
+::: {.photo-meta}
+[Noviembre de 1978]{.photo-year}
+**Graduación de su hermana Amelia**
+Entregándole el título universitario en LUZ, orgullo compartido de toda la familia.
+:::
+:::
+
+::: {.photo-card}
+![Navidad en familia (2006)](images/navidad-familia-2006.jpg){group="galeria" description="Diciembre de 2006: Reunión navideña familiar junto a Magdalena, Mónica y seres queridos."}
+
+::: {.photo-meta}
+[Diciembre de 2006]{.photo-year}
+**Navidad en familia**
+Encuentro decembrino compartiendo en el hogar.
 :::
 :::
 
@@ -129,32 +235,42 @@ Un momento espontáneo de baile, sonrisas y complicidad.
 :::
 
 ::: {.photo-card}
-![Navidad en familia (2006)](images/navidad-familia-2006.jpg){group="galeria" description="Diciembre de 2006: Reunión navideña familiar junto a Magdalena, Mónica y seres queridos."}
-
-::: {.photo-meta}
-[Diciembre de 2006]{.photo-year}
-**Navidad en familia**
-Encuentro decembrino compartiendo en el hogar.
-:::
-:::
-
-::: {.photo-card}
-![Sonrisas en reunión familiar](images/chinco-familia-sonrisa-1.jpg){group="galeria" description="Compartiendo una gran sonrisa junto a su hermano menor Oscar."}
+![Sonrisas junto a su hermano menor Oscar](images/chinco-familia-sonrisa-1.jpg){group="galeria" description="Compartiendo una gran sonrisa junto a su hermano menor Oscar Ferrer González."}
 
 ::: {.photo-meta}
 [Memoria familiar]{.photo-year}
-**Alegría compartida**
+**Con su hermano Oscar**
 Su carácter afable y cercano en un reencuentro familiar.
 :::
 :::
 
 ::: {.photo-card}
-![Encuentro familiar con su hermana](images/chinco-familia-sonrisa-2.jpg){group="galeria" description="Otro instante entrañable de sonrisas y afecto junto a su hermana Amelia."}
+![Encuentro familiar con su hermana Amelia](images/chinco-familia-sonrisa-2.jpg){group="galeria" description="Otro instante entrañable de sonrisas y afecto junto a su hermana Amelia Rosa."}
 
 ::: {.photo-meta}
 [Memoria familiar]{.photo-year}
-**Afecto en familia**
+**Con su hermana Amelia**
 Compartiendo sonrisas en reunión familiar.
+:::
+:::
+
+::: {.photo-card}
+![Reunión de los hermanos Ferrer González](images/chinco-hermanos-ferrer.jpeg){group="galeria" description="Reencuentro de los hermanos Ferrer González, unidos por el ejemplo, el afecto y el orgullo de sus raíces zulianas."}
+
+::: {.photo-meta}
+[Hermanos Ferrer González]{.photo-year}
+**Reencuentro de hermanos**
+Compartiendo con su hermana Amelia y sus hermanos en reunión familiar.
+:::
+:::
+
+::: {.photo-card}
+![Conversación con su hermano Oscar en Atlanta](images/conversacion-con-oscar.jpeg){group="galeria" description="Conversación serena en la terraza de la casa de su hermano Oscar en Atlanta. Como expresó Oscar al compartir esta imagen: «Yo siempre oyendo con mucha atención las palabras sabias de tu padre»."}
+
+::: {.photo-meta}
+[Atlanta, EE. UU.]{.photo-year}
+**Charla con su hermano Oscar**
+«Siempre oyendo con mucha atención las palabras sabias de tu padre».
 :::
 :::
 
@@ -164,17 +280,16 @@ Compartiendo sonrisas en reunión familiar.
 ::: {.photo-meta}
 [Generaciones]{.photo-year}
 **Con esposa, hijas y nietos**
-Rodeado del cariño de varias generaciones de la familia.
+Con Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz y Gabriel Chiquinquirá.
 :::
 :::
 
-
-::: {.photo-card}
-![En la graduación de doctorado de José Rafael](images/chinco-graduacion-jose-rafael.JPG){group="galeria" description="Celebrando la obtención del título de Doctorado en Ciencias de su hijo José Rafael."}
+::: {.photo-card .portrait-fit}
+![En la graduación de doctorado de José Rafael](images/chinco-graduacion-jose-rafael.JPG){group="galeria" description="Celebrando la obtención del título de Doctorado en Ciencias de su hijo José Rafael en Altos de Pipe, Venezuela: los dos doctores José Ferrer de la familia."}
 
 ::: {.photo-meta}
 [Altos de Pipe, Venezuela]{.photo-year}
-**Junto a José Rafael**
+**Graduación doctoral de José Rafael**
 Los dos Drs. José Ferrer de la familia.
 :::
 :::

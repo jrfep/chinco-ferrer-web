@@ -1,16 +1,46 @@
 ---
 title: "Photo Gallery"
-subtitle: "Historical, institutional, and family archive · Click any photograph to view full screen"
+subtitle: "Historical, institutional, memorabilia, and family archive · Click any image to view full screen"
 toc: true
 ---
 
 ::: {.callout-note appearance="simple"}
-Click on any photograph below to open it full screen with its full contextual caption and browse using the arrow keys.
+Click on any photograph below to open it full screen with its full contextual caption and browse using the arrow keys. If you have additional photographs from any chapter of his life and would like to share them, please reach out via the [contact section](index.qmd#contact-and-contributions).
 :::
 
-## Academic Life, Public Service & Honors
+## Education, University Life & Rectorship
 
 ::: {.photo-grid}
+
+::: {.photo-card}
+![Studying in a hammock](../images/chinco-estudiante.jpeg){group="gallery-en" description="A youthful portrait of José Chiquinquirá 'Chinco' Ferrer smiling brightly while studying from a Venezuelan hammock (chinchorro), capturing his love for learning and warm humor."}
+
+::: {.photo-meta}
+[Student Years]{.photo-year}
+**Studying in a Hammock**
+A joyful early portrait reflecting his enduring enthusiasm for learning.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![University graduation with his mother Ángela](../images/chinco-graduacion.jpeg){group="gallery-en" description="José Chiquinquirá Ferrer at his university graduation from La Universidad del Zulia alongside his mother, Ángela Antonia González de Ferrer, whose unshakable belief in education propelled her children to university."}
+
+::: {.photo-meta}
+[LUZ Graduation]{.photo-year}
+**Graduation with His Mother Ángela**
+First university graduate in the family, beside the mother who made education non-negotiable.
+:::
+:::
+
+::: {.photo-card}
+![Master's studies at Penn State](../images/chinco-penn-state-maestria.jpg){group="gallery-en" description="José Chiquinquirá Ferrer at his desk with a typewriter and textbooks during his Master's studies at The Pennsylvania State University (Penn State), in the apartment he shared with fellow graduate student Luis Urdaneta."}
+
+::: {.photo-meta}
+[1966–1967 · Penn State]{.photo-year}
+**Master's Studies in Pennsylvania**
+At his study desk in the apartment shared with fellow student Luis Urdaneta.
+:::
+:::
 
 ::: {.photo-card .portrait-fit}
 ![Rector of La Universidad del Zulia](../images/rector-luz-toga.jpg){group="gallery-en" description="Dr. José Chiquinquirá Ferrer González wearing academic regalia and the Rector's medal during his term as Twelfth Rector of La Universidad del Zulia (1984–1988), the first engineer to lead the university."}
@@ -19,6 +49,16 @@ Click on any photograph below to open it full screen with its full contextual ca
 [1984–1988]{.photo-year}
 **Twelfth Rector of LUZ**
 In academic regalia with the Rector's medal of La Universidad del Zulia.
+:::
+:::
+
+::: {.photo-card}
+![LUZ Leadership at Commencement Ceremony](../images/acto-grado-luz.jpg){group="gallery-en" description="Rector José Chiquinquirá Ferrer González (wearing the tricolor rectoral medal) surrounded by university officers and deans in academic regalia at a solemn LUZ commencement ceremony."}
+
+::: {.photo-meta}
+[1984–1988 · LUZ]{.photo-year}
+**University Authorities at Commencement**
+Alongside fellow LUZ university leaders and deans in full academic regalia.
 :::
 :::
 
@@ -32,15 +72,21 @@ Representing the LUZ university community during the papal visit to Maracaibo.
 :::
 :::
 
-::: {.photo-card}
-![Presiding over a LUZ Commencement Ceremony](../images/acto-grado-luz.jpg){group="gallery-en" description="Conferring degrees beneath the university crest during a solemn commencement ceremony at La Universidad del Zulia."}
+::: {.photo-card .press-fit}
+![“¡Hazlo por LUZ!” University Fundraising Poster](../images/afiche-promocion-fondos-luz.jpeg){group="gallery-en" description="Promotional poster for the Special University Lottery in partnership with Lotería del Zulia ('¡Hazlo por LUZ! — Light shines from Zulia to all Venezuela'), championed during Rector José Ch. Ferrer's term to fund upgrades to LUZ libraries and sports facilities."}
 
 ::: {.photo-meta}
-[1984–1988]{.photo-year}
-**LUZ Commencement Ceremony**
-Conferring academic hoods and diplomas beneath the LUZ crest.
+[1984–1988 · Institutional Campaign]{.photo-year}
+**“¡Hazlo por LUZ!” (Lotería del Zulia)**
+Special university lottery supporting LUZ's libraries and athletic facilities.
 :::
 :::
+
+:::
+
+## Petroleum Industry, Sports & Honors
+
+::: {.photo-grid}
 
 ::: {.photo-card}
 ![Technical Conference with Dr. S. M. Farouq Ali](../images/congreso-farouq-ali.jpg){group="gallery-en" description="Archival photograph alongside his doctoral mentor and thermal recovery pioneer Dr. S. M. Farouq Ali (at the podium), while Dr. Ferrer takes notes at the technical table."}
@@ -52,6 +98,16 @@ Sharing a technical conference session with his Penn State doctoral advisor.
 :::
 :::
 
+::: {.photo-card .contain-fit}
+![CEPET Western Region Manager Business Card](../images/chinco-gerente-cepet.jpg){group="gallery-en" description="Original business card of José Ch. Ferrer G. as Western Region Manager of CEPET (PDVSA's Training and Development Center), based on the eastern shore of Lake Maracaibo in Cabimas, Zulia State."}
+
+::: {.photo-meta}
+[1987–1995 · PDVSA / CEPET]{.photo-year}
+**CEPET Western Region Manager**
+Vintage institutional card from his leadership of petroleum training in Western Venezuela.
+:::
+:::
+
 ::: {.photo-card}
 ![Founding Members of ANIH](../images/anih-miembros-fundadores.jpg){group="gallery-en" description="Founding Members of Venezuela's National Academy of Engineering and Habitat (ANIH) at the Palacio de las Academias in Caracas. Dr. Ferrer (Chair V) stands on the far left of the second row."}
 
@@ -59,6 +115,26 @@ Sharing a technical conference session with his Penn State doctoral advisor.
 [National Academy]{.photo-year}
 **Founding Members of ANIH**
 At the Palacio de las Academias in Caracas, where he held Chair V.
+:::
+:::
+
+::: {.photo-card .contain-fit}
+![Autographed Baseball — LUZ Back-to-Back JUVINES Champions 1985 & 1987](../images/memento-beisbol-juvines.jpg){group="gallery-en" description="Autographed Wilson baseball signed by LUZ's baseball team—back-to-back university champions of the 1985 and 1987 JUVINES under manager Luis Marín—dedicated to 'Rector of LUZ José Chinco Ferrer'."}
+
+::: {.photo-meta}
+[1985 & 1987 · JUVINES]{.photo-year}
+**LUZ Back-to-Back Baseball Champions**
+Signed championship ball dedicated to Rector “Chinco” Ferrer by LUZ's players.
+:::
+:::
+
+::: {.photo-card .contain-fit}
+![“Miguel Sanabria I.” Sports Merit Order — FEVEDES](../images/memento-orden-miguel-sanabria.JPG){group="gallery-en" description="Medallion of the 'Miguel Sanabria I.' Sports Merit Order conferred by the Venezuelan University Sports Federation (FEVEDES) in recognition of his strong support for university athletics."}
+
+::: {.photo-meta}
+[University Sports · FEVEDES]{.photo-year}
+**“Miguel Sanabria I.” Sports Order**
+University sports merit distinction awarded by FEVEDES.
 :::
 :::
 
@@ -89,22 +165,52 @@ With Magdalena and Juan Carlos during the virtual SVIP ceremony.
 ::: {.photo-grid}
 
 ::: {.photo-card .portrait-fit}
-![Rafael Ferrer, his father](../images/padres-rafael-ferrer.jpg){group="gallery-en" description="Archival family portrait of Rafael Ferrer, father of José Chiquinquirá Ferrer González."}
+![Rafael Augusto Ferrer Morales, his father](../images/padres-rafael-ferrer.jpg){group="gallery-en" description="Archival family portrait of Rafael Augusto Ferrer Morales (1915–1971), father of José Chiquinquirá Ferrer González."}
 
 ::: {.photo-meta}
 [Origins · Zulia]{.photo-year}
-**Rafael Ferrer**
-Archival portrait of his father, anchor of his Zulian roots.
+**Rafael Augusto Ferrer Morales**
+Archival portrait of his father (1915–1971), anchor of his Zulian roots.
 :::
 :::
 
 ::: {.photo-card .portrait-fit}
-![Ángela González de Ferrer, his mother](../images/padres-angela-gonzalez.jpg){group="gallery-en" description="Archival family portrait of Ángela González de Ferrer, his mother, who named him 'Chiquinquirá' because he was born on December 8, the Feast of the Immaculate Conception."}
+![Ángela Antonia González de Ferrer, his mother](../images/padres-angela-gonzalez.jpg){group="gallery-en" description="Archival family portrait of Ángela Antonia González de Ferrer (1919–1997), his mother—an extraordinary example of hard work, Marian faith, and absolute conviction in education."}
 
 ::: {.photo-meta}
 [Origins · Zulia]{.photo-year}
-**Ángela González de Ferrer**
-Archival portrait of his mother, to whom he remained deeply devoted.
+**Ángela Antonia González de Ferrer**
+Archival portrait of his mother (1919–1997), tireless champion of her children's education.
+:::
+:::
+
+::: {.photo-card}
+![Chinco's first car and his younger brother Euclides](../images/primer-carro-calle-venezuela.jpg){group="gallery-en" description="Archival snapshot at the end of Calle Venezuela in Maracaibo's El Saladillo neighborhood showing young Euclides beside the first car Chinco bought with his Shell scholarship, with the back edge of their modest family home visible on the right."}
+
+::: {.photo-meta}
+[Maracaibo · 1960s]{.photo-year}
+**His First Car & Childhood Home**
+Younger brother Euclides beside Chinco's first car at the end of Calle Venezuela.
+:::
+:::
+
+::: {.photo-card}
+![Presenting his sister Amelia's university diploma (1978)](../images/graduacion-hermana-amelia.jpeg){group="gallery-en" description="November 1978: Wearing academic regalia at LUZ, José Chiquinquirá Ferrer presents his sister Amelia Rosa with her university diploma—a joyful symbol of the academic path he helped open for all his siblings."}
+
+::: {.photo-meta}
+[November 1978]{.photo-year}
+**His Sister Amelia's Graduation**
+Handing her university diploma at LUZ—a proud milestone for the entire family.
+:::
+:::
+
+::: {.photo-card}
+![Family Christmas Gathering (2006)](../images/navidad-familia-2006.jpg){group="gallery-en" description="December 2006: Christmas gathering at home with Magdalena, Mónica, and extended family."}
+
+::: {.photo-meta}
+[December 2006]{.photo-year}
+**Family Christmas**
+Celebrating the December holidays together at home.
 :::
 :::
 
@@ -129,42 +235,62 @@ A spontaneous moment of dancing, laughter, and warmth.
 :::
 
 ::: {.photo-card}
-![Family Christmas Gathering (2006)](../images/navidad-familia-2006.jpg){group="gallery-en" description="December 2006: Christmas gathering at home with Magdalena, Mónica, and extended family."}
+![Warm smiles with his younger brother Oscar](../images/chinco-familia-sonrisa-1.jpg){group="gallery-en" description="Sharing warm laughter alongside his youngest brother, Oscar Ferrer González."}
 
 ::: {.photo-meta}
-[December 2006]{.photo-year}
-**Family Christmas**
-Celebrating the December holidays together at home.
+[Family Memory]{.photo-year}
+**With His Brother Oscar**
+His approachable warmth during a family gathering.
 :::
 :::
 
 ::: {.photo-card}
-![Warm smiles at a family gathering](../images/chinco-familia-sonrisa-1.jpg){group="gallery-en" description="Sharing warm laughter during a family reunion."}
+![Sharing smiles with his sister Amelia](../images/chinco-familia-sonrisa-2.jpg){group="gallery-en" description="Another cherished snapshot of laughter and affection with his sister Amelia Rosa."}
 
 ::: {.photo-meta}
 [Family Memory]{.photo-year}
-**Shared Joy**
-His approachable warmth at a family gathering.
-:::
-:::
-
-::: {.photo-card}
-![Sharing smiles in family](../images/chinco-familia-sonrisa-2.jpg){group="gallery-en" description="Another cherished snapshot of laughter and affection among family."}
-
-::: {.photo-meta}
-[Family Memory]{.photo-year}
-**Family Affection**
+**With His Sister Amelia**
 Warm smiles shared during a family visit.
 :::
 :::
 
 ::: {.photo-card}
-![Across Generations at the Family Table](../images/familia-generaciones.jpg){group="gallery-en" description="Gathered around the family table with Magdalena, family, and grandchildren."}
+![Reunion of the Ferrer González Siblings](../images/chinco-hermanos-ferrer.jpeg){group="gallery-en" description="Reunion of the Ferrer González siblings, united by lifelong affection and shared Zulian roots."}
+
+::: {.photo-meta}
+[Ferrer González Siblings]{.photo-year}
+**Sibling Reunion**
+Together with his sister Amelia and brothers at a family gathering.
+:::
+:::
+
+::: {.photo-card}
+![Conversation with his brother Oscar in Atlanta](../images/conversacion-con-oscar.jpeg){group="gallery-en" description="A quiet conversation on the porch of his brother Oscar's home in Atlanta. As Oscar wrote when sharing this photo: 'Always listening attentively to your father's wise words.'"}
+
+::: {.photo-meta}
+[Atlanta, USA]{.photo-year}
+**In Conversation with Oscar**
+“Always listening attentively to your father's wise words.”
+:::
+:::
+
+::: {.photo-card}
+![Across Generations at the Family Table](../images/familia-generaciones.jpg){group="gallery-en" description="Gathered around the family table with Magdalena, his daughter Mónica Beatriz, his daughter-in-law Ada Yelitza, and his grandchildren Alejandra Beatriz and Gabriel Chiquinquirá."}
 
 ::: {.photo-meta}
 [Generations]{.photo-year}
-**With Wife, Family & Grandchildren**
-Surrounded by the love of multiple generations.
+**Across Generations**
+With Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz, and Gabriel Chiquinquirá.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![At José Rafael's Ph.D. Graduation](../images/chinco-graduacion-jose-rafael.JPG){group="gallery-en" description="Celebrating his son José Rafael earning his Doctor of Science degree in Altos de Pipe, Venezuela—the two Drs. José Ferrer in the family."}
+
+::: {.photo-meta}
+[Altos de Pipe, Venezuela]{.photo-year}
+**José Rafael's Doctoral Graduation**
+The two Drs. José Ferrer in the family.
 :::
 :::
 

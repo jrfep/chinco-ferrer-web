@@ -346,6 +346,14 @@ table td, table th {
   object-position: center top;
 }
 
+.photo-card.contain-fit img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center center;
+  background-color: #F4F0E8;
+  padding: 0.35rem;
+}
+
 .photo-card figcaption,
 .photo-card .figure-caption {
   display: none;
@@ -410,10 +418,81 @@ blockquote {
   padding-left: 1.15rem;
 }
 
-/* Footer */
+/* Contact & archive contributions card */
+.contact-card {
+  background: #FFFFFF;
+  border: 1px solid #E5DFD3;
+  border-top: 3px solid #A67C37;
+  border-radius: 10px;
+  padding: 1.45rem 1.75rem;
+  margin: 2rem 0 1.2rem 0;
+  box-shadow: 0 3px 14px rgba(27, 54, 93, 0.05);
+}
+
+.contact-card h2,
+.contact-card h3 {
+  margin-top: 0;
+  border-bottom: none;
+  padding-bottom: 0;
+  font-size: 1.25rem;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+.contact-btn {
+  display: inline-block;
+  background-color: #1B365D;
+  color: #FAF8F5 !important;
+  padding: 0.45rem 1.05rem;
+  border-radius: 999px;
+  font-size: 0.93rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background-color 0.18s ease;
+}
+
+.contact-btn:hover {
+  background-color: #8A6223;
+  color: #FFFFFF !important;
+}
+
+.contact-btn-outline {
+  background-color: transparent;
+  color: #1B365D !important;
+  border: 1.5px solid #1B365D;
+}
+
+.contact-btn-outline:hover {
+  background-color: #1B365D;
+  color: #FAF8F5 !important;
+}
+
+/* Footer — leave clear space on the bottom-right so Netlify badges never overlap text */
 .nav-footer {
   border-top: 3px solid #A67C37;
-  font-size: 0.92rem;
+  font-size: 0.91rem;
+  padding-top: 1.15rem;
+  padding-bottom: 2.8rem;
+  padding-right: 1rem;
+}
+
+.nav-footer .nav-footer-left {
+  text-align: left;
+  line-height: 1.55;
+}
+
+.nav-footer .nav-footer-center {
+  text-align: left;
+  line-height: 1.55;
+}
+
+.nav-footer .nav-footer-right {
+  min-width: 11rem;
 }
 
 .nav-footer a {
