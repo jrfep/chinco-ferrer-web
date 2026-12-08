@@ -23,6 +23,9 @@ quarto render
 echo "==> Rendering English site (en/ -> _site/en/)..."
 quarto render en
 
+echo "==> Rendering German site (de/ -> _site/de/)..."
+quarto render de
+
 # Ensure shared images and scripts are present at _site root
 mkdir -p _site/images _site/scripts
 cp -R images/. _site/images/

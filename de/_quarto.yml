@@ -1,0 +1,74 @@
+project:
+  type: website
+  output-dir: ../_site/de
+  render:
+    - index.qmd
+    - biografie.qmd
+    - werdegang.qmd
+    - stimmen.qmd
+    - galerie.qmd
+    - chronologie.qmd
+
+lang: de
+
+website:
+  title: "Dr. José Chiquinquirá Ferrer González"
+  description: "Gedenkseite zu Leben, akademischem Wirken, Laufbahn in der Erdölindustrie, sportlichem Engagement und Familienerinnerungen an Dr. José Chiquinquirá „Chinco“ Ferrer González (1938–2026)."
+  bread-crumbs: false
+  back-to-top-navigation: true
+  navbar:
+    background: "#1B365D"
+    foreground: "#FAF8F5"
+    search: true
+    left:
+      - text: "Startseite"
+        href: index.qmd
+      - text: "Biografie"
+        href: biografie.qmd
+      - text: "Werdegang"
+        href: werdegang.qmd
+      - text: "Stimmen"
+        href: stimmen.qmd
+      - text: "Galerie"
+        href: galerie.qmd
+      - text: "Chronologie"
+        href: chronologie.qmd
+    right:
+      - text: "DE"
+        icon: globe
+        menu:
+          - text: "Español"
+            href: ../index.html
+          - text: "English"
+            href: ../en/index.html
+          - text: "Deutsch"
+            href: index.html
+  page-footer:
+    background: "#132744"
+    foreground: "#E6E2DA"
+    left: |
+      **In liebevoller Erinnerung an José Chiquinquirá „Chinco“ Ferrer González (1938–2026)**
+      Gepflegt von José Rafael Ferrer-Paris · [Kontakt & Beiträge](index.qmd#kontakt-und-beitraege)
+    center: |
+      [Español](../index.html) · [English](../en/index.html) · [GitHub-Repository](https://github.com/jrfep/chinco-ferrer-web)
+    right: ""
+
+format:
+  html:
+    theme:
+      - cosmo
+      - ../styles/memorial.scss
+    toc: true
+    toc-title: "Auf dieser Seite"
+    toc-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true
+    lightbox:
+      match: auto
+      effect: fade
+      desc-position: bottom
+      loop: true
+    include-after-body:
+      text: |
+        <script src="../scripts/lang-switch.js"></script>
+        <script src="../scripts/contact-form.js"></script>

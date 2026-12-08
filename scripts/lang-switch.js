@@ -1,51 +1,72 @@
 /**
- * Smart ES <-> EN language switcher for equivalent pages.
- * Keeps the visitor on the matching section when toggling languages.
+ * Smart ES <-> EN <-> DE language switcher for equivalent pages.
+ * Keeps the visitor on the matching section when switching between any of the three languages.
  */
 (function () {
-  var esToEn = {
-    "": "en/index.html",
-    "index.html": "en/index.html",
-    "biografia.html": "en/biography.html",
-    "trayectoria.html": "en/career.html",
-    "testimonios.html": "en/testimonials.html",
-    "galeria.html": "en/gallery.html",
-    "cronologia.html": "en/timeline.html"
-  };
+  var pages = [
+    { es: "index.html", en: "index.html", de: "index.html" },
+    { es: "biografia.html", en: "biography.html", de: "biografie.html" },
+    { es: "trayectoria.html", en: "career.html", de: "werdegang.html" },
+    { es: "testimonios.html", en: "testimonials.html", de: "stimmen.html" },
+    { es: "galeria.html", en: "gallery.html", de: "galerie.html" },
+    { es: "cronologia.html", en: "timeline.html", de: "chronologie.html" }
+  ];
 
-  var enToEs = {
-    "": "../index.html",
-    "index.html": "../index.html",
-    "biography.html": "../biografia.html",
-    "career.html": "../trayectoria.html",
-    "testimonials.html": "../testimonios.html",
-    "gallery.html": "../galeria.html",
-    "timeline.html": "../cronologia.html"
-  };
-
-  function updateLanguageLinks() {
+  function detectContext() {
     var path = window.location.pathname || "/";
     var parts = path.split("/").filter(Boolean);
-    var isEn = parts.indexOf("en") !== -1;
+    var lang = "es";
+    if (parts.indexOf("en") !== -1) {
+      lang = "en";
+    } else if (parts.indexOf("de") !== -1) {
+      lang = "de";
+    }
+
     var last = parts.length > 0 ? parts[parts.length - 1] : "index.html";
-    if (last === "en") {
+    if (last === "en" || last === "de" || last === "") {
       last = "index.html";
     }
-    if (last.indexOf(".") === -1 && last !== "") {
+    if (last.indexOf(".") === -1) {
       last = last + ".html";
     }
 
-    var target = isEn ? (enToEs[last] || "../index.html") : (esToEn[last] || "en/index.html");
-    var links = document.querySelectorAll(".navbar a.nav-link, .nav-footer a");
+    var entry = pages[0];
+    for (var i = 0; i < pages.length; i++) {
+      if (pages[i][lang] === last) {
+        entry = pages[i];
+        break;
+      }
+    }
+    return { lang: lang, entry: entry };
+  }
+
+  function buildHref(currentLang, targetLang, entry) {
+    var file = entry[targetLang] || "index.html";
+    if (currentLang === targetLang) {
+      return file;
+    }
+    if (currentLang === "es") {
+      return targetLang + "/" + file;
+    }
+    if (targetLang === "es") {
+      return "../" + file;
+    }
+    return "../" + targetLang + "/" + file;
+  }
+
+  function updateLanguageLinks() {
+    var ctx = detectContext();
+    var links = document.querySelectorAll(
+      ".navbar .dropdown-menu a.dropdown-item, .navbar a.nav-link, .nav-footer a"
+    );
     links.forEach(function (link) {
       var text = (link.textContent || "").trim().toLowerCase();
-      if (
-        text === "english" ||
-        text === "español" ||
-        text === "english version" ||
-        text === "versión en español"
-      ) {
-        link.setAttribute("href", target);
+      if (text === "español" || text === "versión en español") {
+        link.setAttribute("href", buildHref(ctx.lang, "es", ctx.entry));
+      } else if (text === "english" || text === "english version") {
+        link.setAttribute("href", buildHref(ctx.lang, "en", ctx.entry));
+      } else if (text === "deutsch" || text === "deutsche version") {
+        link.setAttribute("href", buildHref(ctx.lang, "de", ctx.entry));
       }
     });
   }

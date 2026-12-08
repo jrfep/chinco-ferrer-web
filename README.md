@@ -1,31 +1,40 @@
 # Sitio Web Conmemorativo — Dr. José Chiquinquirá «Chinco» Ferrer González (1938–2026)
 
-Sitio web estático bilingüe (**español** en `/` e **inglés** en `/en/`) construido con **Quarto**, diseñado para mantenerse con facilidad bajo control de versiones (**Git** en **GitHub** o **Bitbucket**) y publicarse automáticamente en **Netlify**.
+Sitio web estático trilingüe (**español** en `/`, **inglés** en `/en/` y **alemán** en `/de/`) construido con **Quarto**, diseñado para mantenerse con facilidad bajo control de versiones (**Git** en **GitHub** o **Bitbucket**) y publicarse automáticamente en **Netlify**.
 
 ## Estructura del proyecto
 
 ```text
 chinco-ferrer-web/
 ├── _quarto.yml           # Configuración y menú del sitio en español (-> _site/)
-├── index.qmd             # Portada en español
+├── index.qmd             # Portada en español (con formulario Netlify Forms)
 ├── biografia.qmd         # Biografía, raíces y crónica familiar
 ├── trayectoria.qmd       # LUZ, industria petrolera, gremios, deporte y obra
 ├── testimonios.qmd       # Testimonios familiares, de colegas y discípulos
 ├── galeria.qmd           # Galería fotográfica con Lightbox (ES)
 ├── cronologia.qmd        # Cronología, distinciones y fuentes (ES)
-├── en/
-│   ├── _quarto.yml       # Configuración y menú del sitio en inglés (-> _site/en/)
-│   ├── index.qmd         # Home (EN)
-│   ├── biography.qmd     # Biography & Roots (EN)
-│   ├── career.qmd        # Career & Legacy (EN)
-│   ├── testimonials.qmd  # Testimonials (EN)
-│   ├── gallery.qmd       # Photo Gallery (EN)
-│   └── timeline.qmd      # Timeline, Honors & Sources (EN)
-├── images/               # Carpeta única de fotografías compartidas por ES y EN
+├── en/                   # Versión completa en inglés (-> _site/en/)
+│   ├── _quarto.yml
+│   ├── index.qmd
+│   ├── biography.qmd
+│   ├── career.qmd
+│   ├── testimonials.qmd
+│   ├── gallery.qmd
+│   └── timeline.qmd
+├── de/                   # Versión completa en alemán (-> _site/de/)
+│   ├── _quarto.yml
+│   ├── index.qmd
+│   ├── biografie.qmd
+│   ├── werdegang.qmd
+│   ├── stimmen.qmd
+│   ├── galerie.qmd
+│   └── chronologie.qmd
+├── images/               # Carpeta única de fotografías compartidas por ES, EN y DE
 ├── styles/memorial.scss  # Estilo editorial y tipografía
 ├── scripts/
-│   ├── build.sh          # Script de compilación local y en Netlify
-│   └── lang-switch.js    # Cambio directo entre páginas equivalentes ES <-> EN
+│   ├── build.sh          # Script de compilación local y en Netlify (ES + EN + DE)
+│   ├── lang-switch.js    # Cambio directo entre páginas equivalentes ES <-> EN <-> DE
+│   └── contact-form.js   # Envío en línea para formularios de Netlify Forms
 └── netlify.toml          # Configuración declarativa para Netlify
 ```
 
