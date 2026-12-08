@@ -1,0 +1,132 @@
+---
+pagetitle: "Dr. José Chiquinquirá „Chinco“ Ferrer González (1938–2026)"
+toc: false
+---
+
+::: {.memorial-hero}
+::: {.memorial-hero-photo}
+![Dr. José Chiquinquirá Ferrer González im akademischen Talar als Rektor der LUZ](../images/rector-luz-toga.jpg){group="startseite-de" description="Dr. José Chiquinquirá Ferrer González im akademischen Talar mit der Rektorenkette während seiner Amtszeit als zwölfter Rektor der Universidad del Zulia (1984–1988)."}
+:::
+
+::: {.memorial-hero-text}
+::: {.memorial-dates}
+8. Dezember 1938 · 30. November 2026
+:::
+
+# José Chiquinquirá „Chinco“ Ferrer González
+
+::: {.memorial-subtitle}
+Erdölingenieur · Emeritierter Professor und Zwölfter Rektor der Universidad del Zulia · Gründungsmitglied der Nationalen Akademie für Ingenieurwesen und Lebensraum · Sportfunktionär
+:::
+
+::: {.memorial-epigraph}
+„Das Wichtigste am Sport ist nicht, länger zu leben, sondern besser zu leben … Nur wenige verstehen heute, dass für die Entwicklung der Jugend das Körperliche genauso grundlegend ist wie das Geistige.“
+:::
+:::
+:::
+
+Das Leben von **Dr. José Chiquinquirá Ferrer González** — für Generationen von Studierenden, Kollegen und Menschen aus dem Bundesstaat Zulia liebevoll **„Chinco“ Ferrer** — ist ein beeindruckendes Zeugnis für Zielstrebigkeit, geistige Disziplin und Dienst am Gemeinwohl. Von seiner Kindheit im ländlichen Mara im Westen Venezuelas über seine Promotion (*Ph.D. Summa Cum Laude*) an der Pennsylvania State University bis hin zu seiner Wahl zum **ersten Ingenieur im Amt des Rektors der Universidad del Zulia (1984–1988)** widmete er mehr als sechs Jahrzehnte der Ausbildung und Förderung junger Menschen in der Wissenschaft, der nationalen und internationalen Erdölindustrie sowie dem venezolanischen Sport.
+
+::: {.callout-note appearance="simple"}
+## Zum Umfang dieses biografischen Archivs
+Diese Gedenkseite vereint biografische Aufzeichnungen, Erinnerungen und historische Fotografien aus institutionellen Archiven, Presseberichten, wissenschaftlichen Veröffentlichungen und dem Familienarchiv. Angesichts eines reichen Lebenswerks über mehr als sechzig Jahre an der Universität, in der Erdölindustrie, in Fachverbänden und im Sport versteht sich diese Seite als offenes, lebendiges Archiv, das weiter um Dokumente, Anekdoten und Fotografien wachsen soll.
+:::
+
+## Streifzug durch sein Leben und Vermächtnis
+
+::: {.nav-cards}
+::: {.nav-card}
+### Biografie & Wurzeln
+Seine Herkunft aus dem Weiler Las Cruces (Gemeinde Mara), seine Schuljahre, die Familie mit Magdalena Beatriz Paris de Ferrer und liebevolle Erinnerungen aus der Familienchronik seines Bruders Oscar.
+
+[Biografie lesen →](biografie.qmd){.card-link}
+:::
+
+::: {.nav-card}
+### Werdegang & Werk
+Sein Wirken an der LUZ, seine Führungsaufgaben bei CEPET, CIED, Oleoluz, Schlumberger und Pacific Rubiales, sein Verbandsengagement, der Sport (JUVINES, Bolivarianische Spiele, Maracaibo '98) und seine Forschung.
+
+[Werdegang erkunden →](werdegang.qmd){.card-link}
+:::
+
+::: {.nav-card}
+### Stimmen & Erinnerungen
+Buchwidmung und Danksagung von Magdalena Paris de Ferrer, Erinnerungen der Familie sowie Würdigungen von Kollegen, ehemaligen Studierenden und Ingenieurverbänden.
+
+[Stimmen lesen →](stimmen.qmd){.card-link}
+:::
+
+::: {.nav-card}
+### Fotogalerie
+Historische Aufnahmen aus seiner Rektoratszeit, vom Besuch Papst Johannes Pauls II. (1985), aus der Nationalen Akademie, von Ehrungen sowie warme Familienmomente mit Kontext.
+
+[Galerie ansehen →](galerie.qmd){.card-link}
+:::
+
+::: {.nav-card}
+### Chronologie & Quellen
+Zeitleiste von 1938 bis 2026, Auszeichnungen, der nach ihm benannte SVIP-Ehrenpreis, die Anden-Schmetterlingsart *Redonda chiquinquirana* sowie dokumentarische Quellen.
+
+[Chronologie ansehen →](chronologie.qmd){.card-link}
+:::
+:::
+
+## Biografischer Überblick
+
+| Bereich | Angaben |
+| :--- | :--- |
+| **Vollständiger Name** | José Chiquinquirá Ferrer González („Chinco“ Ferrer) |
+| **Geboren** | 8. Dezember 1938, Caserío Las Cruces (Hato El Lucero), Gemeinde Mara (zwischen Santa Cruz de Mara und El Moján), Bundesstaat Zulia, Venezuela *(standesamtlich am 31. Dezember 1938 eingetragen; dieses Datum erscheint in offiziellen Dokumenten)* |
+| **Verstorben** | 30. November 2026, Monterrey, Mexiko (im Alter von 87 Jahren) |
+| **Familie** | Sohn von Rafael Augusto Ferrer Morales und Ángela Antonia González de Ferrer. Ehemann von Magdalena Beatriz Paris de Ferrer (Emeritierte Professorin der LUZ). Vater von José Rafael, Mónica Beatriz und Juan Carlos Ferrer Paris |
+| **Ausbildung** | Abitur (Liceo Baralt, 1958); Erdölingenieur mit höchster Auszeichnung (LUZ, 1964, Shell-Stipendiat und -Praktikant); M.Sc. (Penn State, 1966–1967); Ph.D. *Summa Cum Laude* in Petroleum & Natural Gas Engineering (Penn State, Mai 1975) |
+| **Ämter an der LUZ** | Dozent (1964–1988, Ordentlicher Professor 1976); Direktor der Schulen für Erdöl- und Chemieingenieurwesen (1968–1971); kommissarischer Direktor von INPELUZ (1975); Dekan der Ingenieurfakultät (1975–1978); Universitätssekretär (1980–1984); Zwölfter Rektor (1984–1988); Emeritierter Professor |
+| **Erdölindustrie** | Manager bei CEPET (Standort Tamare, 1987–1995) und CIED (Übergang Maracaibo–Caracas, 1995–1996); Maraven / PDVSA Occidente (1996–1997); Geschäftsführer von Oleoluz (1997–2003); Schlumberger (Mexiko, 2003–2009); Pacific Rubiales Energy (Kolumbien, 2008/2009–2013, STAR-Projekt / Feld Quifa) |
+| **Verbände & Sport** | Mitbegründer von FUNDAE (1978) und Fundación Rolando López Cipriani (1993); Gründungsdirektor der Fundación CIAP Dr. Luis Guillermo Pineda (1997); Chairman der SPE Western Venezuelan Section (1997–1998); zweifacher JUVINES-Meisterrektor und Gastgeber 1987; Vizepräsident der XI. Bolivarianischen Spiele (1989); Präsident der Lateinamerikanischen Little-League-Meisterschaft (1995) und der XVIII. Zentralamerika- und Karibikspiele (Maracaibo '98); SAPLEZ-Preis |
+| **Ehrungen & Widmungen** | Gründungsmitglied und Ordentliches Mitglied (Sitz V) der Nationalen Akademie für Ingenieurwesen und Lebensraum (ANIH); Sportverdienstorden „Miguel Sanabria I.“ (FEVEDES); Goldene Ehrennadel für 50 Berufsjahre (CIV, 2014); Namensgeber des **SVIP-Ehrenpreises „Dr. José Chiquinquirá Ferrer“ für akademische Verdienste** (2022) und der Hochanden-Schmetterlingsart ***Redonda chiquinquirana*** Ferrer-Paris, 2015 |
+
+## Kontakt & Beiträge {#kontakt-und-beitraege}
+
+::: {.contact-card}
+### Gemeinsam die Erinnerung bewahren
+
+Diese Gedenkseite wird von **José Rafael Ferrer-Paris** (Sohn von Dr. Ferrer) gepflegt. Wenn Sie Hörsäle, Projekte, Sportplätze oder Freundschaft mit „Chinco“ geteilt haben und Erinnerungen, historische Angaben, Würdigungen oder auch Fotografien und Dokumente beitragen möchten, freue ich mich sehr über Ihre Nachricht über das folgende Formular.
+
+```{=html}
+<form name="kontakt-de" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="memorial-form" data-sending="Nachricht wird gesendet..." data-success="Herzlichen Dank für Ihre Nachricht. Ich werde sie bald lesen und mich bei Ihnen melden." data-error="Die Nachricht konnte derzeit nicht gesendet werden. Bitte versuchen Sie es später erneut.">
+  <input type="hidden" name="form-name" value="kontakt-de" />
+  <input type="hidden" name="subject" value="Neue Nachricht für das Archiv von José Chiquinquirá Ferrer (%{submissionId})" />
+  <p class="honeypot-field">
+    <label>Dieses Feld bitte leer lassen: <input name="bot-field" /></label>
+  </p>
+
+  <div class="memorial-form-grid">
+    <div class="form-group">
+      <label for="de-name">Vollständiger Name *</label>
+      <input id="de-name" type="text" name="name" required autocomplete="name" placeholder="Ihr Name" />
+    </div>
+    <div class="form-group">
+      <label for="de-email">E-Mail-Adresse *</label>
+      <input id="de-email" type="email" name="email" required autocomplete="email" placeholder="ihre.adresse@beispiel.de" />
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="de-relation">Verbindung oder Beziehung (optional)</label>
+    <input id="de-relation" type="text" name="beziehung" placeholder="z. B. Familie, Freund, ehemaliger Student der LUZ, Kollege bei PDVSA/CEPET ..." />
+  </div>
+
+  <div class="form-group">
+    <label for="de-message">Nachricht, Erinnerung oder Beitrag *</label>
+    <textarea id="de-message" name="message" required placeholder="Teilen Sie eine Erinnerung, einen Hinweis oder schreiben Sie mir, wenn Sie Fotos oder Dokumente für das Archiv beisteuern möchten."></textarea>
+  </div>
+
+  <div class="memorial-form-footer">
+    <button type="submit">Nachricht senden</button>
+    <p class="memorial-form-note">Beiträge sind auch über das <a href="https://github.com/jrfep/chinco-ferrer-web" target="_blank" rel="noopener">GitHub-Repository</a> möglich.</p>
+  </div>
+
+  <div class="form-status" role="status" aria-live="polite"></div>
+</form>
+```
+:::

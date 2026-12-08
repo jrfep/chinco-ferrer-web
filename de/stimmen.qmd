@@ -1,0 +1,136 @@
+---
+title: "Stimmen & Erinnerungen"
+subtitle: "Sein menschliches Vermächtnis in den Worten von Familie, Kollegen, Studierenden und Verbänden"
+---
+
+Über Titel, Ämter und Veröffentlichungen hinaus entsteht das lebendigste Bild von José Chiquinquirá „Chinco“ Ferrer González in den Worten der Menschen, die sein Zuhause, seine Hörsäle und seinen beruflichen Weg mit ihm teilten.
+
+## Aus dem Kreis der Familie
+
+::: {.testimonial-card}
+> „Meinem Ehemann José Chiquinquirá Ferrer González in Liebe und Bewunderung. Chinco: mein großer Lehrer, Freund und Gefährte, der Mensch, der jeden Tag meines Lebens besser gemacht hat und mich entschlossen inspiriert und unterstützt hat, dieses Buch zu schreiben. Seine geistige Stärke, seine Liebe zum Lernen und Forschen, seine Bescheidenheit und Großherzigkeit trotz so vieler beruflicher Erfolge waren mir stets ein lebendiges Beispiel dafür, dass man Ziele immer erreichen kann, wenn man mit Ausdauer und Leidenschaft für sie arbeitet.“
+
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Widmung ihres Lehrbuchs *Fundamentos de Ingeniería de Yacimientos* (Übersetzung aus dem Spanischen)
+:::
+:::
+
+::: {.testimonial-card}
+> „Mein ganz besonderer Dank gilt meinem Professor Dr. José Chiquinquirá Ferrer, dessen ursprüngliche Vorlesungsnotizen zu diesem Thema — während seiner Lehrtätigkeit unter seinen Studierenden verbreitet — bis heute Gültigkeit besitzen und einigen Kollegen als Ausgangspunkt für eigene Veröffentlichungen gedient haben. Der Wunsch, seinen Beitrag zur Ausbildung der Erdölingenieure öffentlich anzuerkennen, war der wichtigste Beweggrund, dieses Buch zu schreiben.“
+
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Danksagung in *Inyección de agua y gas en yacimientos petrolíferos* (Übersetzung aus dem Spanischen)
+:::
+:::
+
+::: {.testimonial-card}
+> „José hat sich sehr über die Nachricht gefreut, dass ein Preis geschaffen wird, der den wertvollen Beitrag von Professorinnen, Professoren und Wissenschaftlern würdigt, um künftige Generationen in unserem Fachgebiet zu inspirieren, und er ist tief bewegt von der Ehre, dass dieser Preis seinen Namen trägt … Mit der Bescheidenheit, die ihn stets ausgezeichnet hat, nimmt José diese Anerkennung an und teilt den Wunsch des Vorstands, dass diese Auszeichnung die Mitglieder der Gesellschaft zu akademischer Exzellenz anspornt, um die Studierenden zu begeistern, die den Herausforderungen der Zukunft begegnen werden.“
+
+::: {.testimonial-author}
+Magdalena Beatriz Paris de Ferrer
+:::
+::: {.testimonial-role}
+Brief an den Landesvorstand der SVIP · Monterrey, 12. September 2022
+:::
+:::
+
+::: {.featured-figure}
+![Ein fröhlicher Augenblick mit seiner Frau Magdalena Beatriz Paris de Ferrer](../images/chinco-magdalena-baile.jpg){group="stimmen-de" description="José Chiquinquirá „Chinco“ Ferrer und Magdalena Beatriz Paris de Ferrer in einem spontanen Moment voller Tanz, Lachen und Lebensfreude im Familienkreis."}
+:::
+
+### Erinnerungen seines Sohnes José Rafael Ferrer
+
+Bei der ersten Verleihung des SVIP-Ehrenpreises (dokumentiert im Mitteilungsblatt *Guanoco* Nr. 74, Dezember 2022) hob **José Rafael Ferrer** drei besonders liebevolle Wesenszüge seines Vaters hervor:
+
+- **Sein feiner Humor im Leben und im Hörsaal:** Selbst bei anspruchsvollen technischen Themen sorgte er für eine herzliche, lebendige Atmosphäre. Gern scherzte er, er habe sich nach dem Abitur zunächst für einen Schreibmaschinenkurs eingeschrieben, weil ihm die Universität zu schwer erschien — und habe am Ende *„aus Hässlichkeit“* Erdölingenieurwesen studiert, denn wer hätte schon einen Sekretär mit seinem Gesicht eingestellt.
+- **Disziplin zwischen Sport und lebenslangem Lernen:** Als begeisterter Baseball- und Basketballfreund, der mit seinen Söhnen auf den Plätzen der LUZ spielte, nutzte er sogar die Werbepausen im Fernsehen während der Spiele, um in seinen Fachbüchern weiterzulesen.
+- **Stille Beharrlichkeit beim Vollenden und Pflanzen:** Sowohl als Rektor der LUZ als auch bei CEPET in Tamare legte er Wert darauf, nützliche Bauten zu vollenden und bei freiwilligen Pflanzaktionen Bäume zu setzen, deren Schatten künftigen Generationen zugutekommen sollte.
+
+---
+
+## Stimmen von Kollegen, Schülern und Verbänden
+
+Die im offiziellen SVIP-Mitteilungsblatt ***Guanoco* Nr. 74** (10. Dezember 2022) gesammelten Würdigungen zeugen von der tiefen Achtung der venezolanischen Erdöl- und Hochschulgemeinschaft:
+
+::: {.testimonial-card}
+> „Er trägt den Namen des bedeutendsten heutigen Vertreters des außergewöhnlichen Talents venezolanischer Erdölingenieure; José Chiquinquirá Ferrer — Chinco für seine Freunde und Schüler — gehört in die Liga der Allerbesten. Mir fällt nur Jones Parra ein, der auf demselben Niveau akademischer Exzellenz steht.“
+
+::: {.testimonial-author}
+Ing. Martín Essenfeld
+:::
+::: {.testimonial-role}
+Professor an der Universidad Central de Venezuela (UCV) und erster Preisträger des „Dr.-José-Chiquinquirá-Ferrer“-Preises (2022)
+:::
+:::
+
+::: {.testimonial-card}
+> „Ich war sein Student und durfte erleben, wie er mit Weisheit und sicherem Gespür die verschiedenen Ämter der Universitätshierarchie ausfüllte — bis hin zum Rektor unserer ruhmreichen und geliebten LUZ.“
+
+::: {.testimonial-author}
+Ing. Rafael D'Elia
+:::
+::: {.testimonial-role}
+Professor an der Universidad de Oriente (UDO), ehemaliger LUZ-Student und SVIP-Preisträger (2022)
+:::
+:::
+
+::: {.testimonial-card}
+> „Seine Bescheidenheit, sein kluger Humor, seine Leidenschaft fürs Lehren, seine menschliche Integrität und vor allem seine Liebe zu seiner Familie.“
+
+::: {.testimonial-author}
+Ing. Javier A. Rodríguez Rubio
+:::
+::: {.testimonial-role}
+Schüler seit 2009 und Initiator des SVIP-Ehrenpreises
+:::
+:::
+
+::: {.testimonial-card}
+> „… alle verbunden mit diesem so lebenswichtigen Thema der Bildung und mit Chinco — was gewissermaßen dasselbe ist.“
+
+::: {.testimonial-author}
+Ing. Emilio Guerra Sambrano
+:::
+::: {.testimonial-role}
+Präsident der Venezolanischen Gesellschaft der Erdölingenieure (SVIP)
+:::
+:::
+
+::: {.testimonial-card}
+> „Ich lernte den jungen Studenten Ferrer 1963 kennen, als er ein Praktikum bei Shell im Erdölfeld La Concepción absolvierte, wo ich als Bezirks-Chefingenieur tätig war.“
+
+::: {.testimonial-author}
+Ing. Richard Corrie
+:::
+::: {.testimonial-role}
+Ehemaliger Direktor der Erdölschule der UCV und ehemaliger Präsident der SVIP
+:::
+:::
+
+::: {.testimonial-card}
+> „Chinco reiste ab, gerade als wir ankamen. Ich kaufte ihm sein Auto ab — einen klassischen roten 68er Mustang mit Schaltgetriebe.“
+
+::: {.testimonial-author}
+Dr. Paúl Esqueda
+:::
+::: {.testimonial-role}
+Emeritierter Professor, The Pennsylvania State University
+:::
+:::
+
+::: {.testimonial-card}
+> „Dr. Ferrer ist ein Vorbild dafür, sein umfassendes Wissen großzügig zu teilen, Forschung anzuregen und es von Generation zu Generation weiterzugeben — und dabei den Lebensweg seiner Schülerinnen und Schüler nachhaltig zu prägen.“
+
+::: {.testimonial-author}
+Landesvorstand der SVIP
+:::
+::: {.testimonial-role}
+Satzung des Ehrenpreises „Dr. José Chiquinquirá Ferrer“ für akademische Verdienste (30. August 2022)
+:::
+:::

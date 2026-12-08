@@ -38,9 +38,15 @@ website:
       - text: "Cronología"
         href: cronologia.qmd
     right:
-      - text: "English"
+      - text: "ES"
         icon: globe
-        href: en/index.html
+        menu:
+          - text: "Español"
+            href: index.html
+          - text: "English"
+            href: en/index.html
+          - text: "Deutsch"
+            href: de/index.html
   page-footer:
     background: "#132744"
     foreground: "#E6E2DA"
@@ -48,7 +54,7 @@ website:
       **En memoria de José Chiquinquirá «Chinco» Ferrer González (1938–2026)**
       Mantenido por José Rafael Ferrer-Paris · [Contacto y aportes](index.qmd#contacto-y-aportes)
     center: |
-      [English version](en/index.html) · [Repositorio en GitHub](https://github.com/jrfep/chinco-ferrer-web)
+      [English](en/index.html) · [Deutsch](de/index.html) · [Repositorio en GitHub](https://github.com/jrfep/chinco-ferrer-web)
     right: ""
 
 format:

@@ -1,0 +1,307 @@
+---
+title: "Fotogalerie"
+subtitle: "Historisches, akademisches und familiäres Archiv · Klicken Sie auf ein Bild zur Vollbildansicht"
+toc: true
+---
+
+::: {.callout-note appearance="simple"}
+Klicken Sie auf eine beliebige Fotografie, um sie in voller Größe mit ausführlicher Beschreibung zu öffnen und mit den Pfeiltasten durch die Galerie zu blättern. Wenn Sie weitere Fotos beisteuern möchten, nutzen Sie gern den [Kontaktbereich](index.qmd#kontakt-und-beitraege).
+:::
+
+## Ausbildung, Universitätsleben und Rektorat
+
+::: {.photo-grid}
+
+::: {.photo-card}
+![Beim Lernen in einer Hängematte](../images/chinco-estudiante.jpeg){group="galerie-de" description="Jugendaufnahme von José Chiquinquirá „Chinco“ Ferrer, der lächelnd mit seinem Notizbuch in einer venezolanischen Hängematte (Chinchorro) lernt — Sinnbild seiner Lernfreude und seines Humors."}
+
+::: {.photo-meta}
+[Studienzeit]{.photo-year}
+**Lernen in der Hängematte**
+Ein fröhliches Jugendporträt voller Begeisterung für das Lernen.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![Universitätsabschluss mit seiner Mutter Ángela](../images/chinco-graduacion.jpeg){group="galerie-de" description="José Chiquinquirá Ferrer bei seinem Universitätsabschluss an der Universidad del Zulia an der Seite seiner Mutter Ángela Antonia González de Ferrer, deren fester Glaube an Bildung ihren Kindern den Weg zur Universität ebnete."}
+
+::: {.photo-meta}
+[Abschluss an der LUZ]{.photo-year}
+**Abschluss mit seiner Mutter Ángela**
+Erster Hochschulabsolvent der Familie an der Seite der Mutter, die Bildung zur Lebensaufgabe machte.
+:::
+:::
+
+::: {.photo-card}
+![Masterstudium an der Penn State](../images/chinco-penn-state-maestria.jpg){group="galerie-de" description="José Chiquinquirá Ferrer an seinem Schreibtisch mit Schreibmaschine und Fachbüchern während seines Masterstudiums an der Pennsylvania State University (Penn State), in der Wohnung, die er mit seinem Kommilitonen Luis Urdaneta teilte."}
+
+::: {.photo-meta}
+[1966–1967 · Penn State]{.photo-year}
+**Masterstudium in Pennsylvania**
+An seinem Schreibtisch in der mit Luis Urdaneta geteilten Studentenwohnung.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![Rektor der Universidad del Zulia](../images/rector-luz-toga.jpg){group="galerie-de" description="Dr. José Chiquinquirá Ferrer González im akademischen Talar mit der Rektorenkette während seiner Amtszeit als zwölfter Rektor der Universidad del Zulia (1984–1988), als erster Ingenieur an der Spitze der Hochschule."}
+
+::: {.photo-meta}
+[1984–1988]{.photo-year}
+**Zwölfter Rektor der LUZ**
+Im akademischen Talar mit der Rektorenkette der Universidad del Zulia.
+:::
+:::
+
+::: {.photo-card}
+![Universitätsleitung bei einer Abschlussfeier der LUZ](../images/acto-grado-luz.jpg){group="galerie-de" description="Rektor José Chiquinquirá Ferrer González (mit der dreifarbigen Rektorenkette) im Kreis von Universitätsleitung und Dekanen im akademischen Talar bei einer feierlichen Graduierung an der Universidad del Zulia."}
+
+::: {.photo-meta}
+[1984–1988 · LUZ]{.photo-year}
+**Feierliche Graduierung an der LUZ**
+Gemeinsam mit dem Leitungsteam und Dekanen der Universität im Talar.
+:::
+:::
+
+::: {.photo-card}
+![Besuch von Papst Johannes Paul II. in Maracaibo](../images/papa-juan-pablo-ii-1985.jpg){group="galerie-de" description="Januar 1985: Der Rektor der LUZ, Dr. José Chiquinquirá Ferrer, begrüßt Papst Johannes Paul II. im Namen der Universitätsgemeinschaft während des historischen Papstbesuchs in Maracaibo."}
+
+::: {.photo-meta}
+[Januar 1985]{.photo-year}
+**Besuch Papst Johannes Pauls II.**
+Als Vertreter der Universitätsgemeinschaft der LUZ beim Papstbesuch in Maracaibo.
+:::
+:::
+
+::: {.photo-card .press-fit}
+![Plakat „¡Hazlo por LUZ!“ — Universitäts-Sonderlotterie](../images/afiche-promocion-fondos-luz.jpeg){group="galerie-de" description="Werbeplakat der Universitäts-Sonderlotterie in Zusammenarbeit mit der Lotería del Zulia („¡Hazlo por LUZ! — Licht strahlt von Zulia über ganz Venezuela“), initiiert während des Rektorats von José Ch. Ferrer zur Finanzierung von Bibliotheken und Sportanlagen der LUZ."}
+
+::: {.photo-meta}
+[1984–1988 · Kampagne]{.photo-year}
+**„¡Hazlo por LUZ!“ (Lotería del Zulia)**
+Sonderlotterie zugunsten der Bibliotheken und Sportanlagen der Universität.
+:::
+:::
+
+:::
+
+## Erdölindustrie, Sport und Ehrungen
+
+::: {.photo-grid}
+
+::: {.photo-card}
+![Fachtagung mit Dr. S. M. Farouq Ali](../images/congreso-farouq-ali.jpg){group="galerie-de" description="Archivfoto gemeinsam mit seinem Doktorvater und Pionier der thermischen Erdölgewinnung Dr. S. M. Farouq Ali (am Rednerpult), während Dr. Ferrer am Podiumstisch Notizen macht."}
+
+::: {.photo-meta}
+[Facharchiv]{.photo-year}
+**Mit Dr. S. M. Farouq Ali**
+Bei einer erdöltechnischen Tagung mit seinem Doktorvater von der Penn State.
+:::
+:::
+
+::: {.photo-card .contain-fit}
+![Visitenkarte als Manager Region West bei CEPET](../images/chinco-gerente-cepet.jpg){group="galerie-de" description="Historische Visitenkarte von José Ch. Ferrer G. als Manager der Region West des CEPET (Aus- und Weiterbildungszentrum von PDVSA) in Cabimas an der Ostküste des Maracaibo-Sees, Bundesstaat Zulia."}
+
+::: {.photo-meta}
+[1987–1995 · PDVSA / CEPET]{.photo-year}
+**Manager Region West bei CEPET**
+Original-Visitenkarte aus seiner Leitungszeit in der technischen Ausbildung im Westen Venezuelas.
+:::
+:::
+
+::: {.photo-card}
+![Gründungsmitglieder der ANIH](../images/anih-miembros-fundadores.jpg){group="galerie-de" description="Gründungsmitglieder der Nationalen Akademie für Ingenieurwesen und Lebensraum (ANIH) im Festsaal des Palacio de las Academias in Caracas. Dr. Ferrer (Sitz V) steht in der zweiten Reihe ganz links."}
+
+::: {.photo-meta}
+[Nationale Akademie]{.photo-year}
+**Gründungsmitglieder der ANIH**
+Im Palacio de las Academias in Caracas, wo er Sitz V als Ordentliches Mitglied innehatte.
+:::
+:::
+
+::: {.photo-card .contain-fit}
+![Signierter Baseball — JUVINES-Doppelmeister 1985 und 1987](../images/memento-beisbol-juvines.jpg){group="galerie-de" description="Von den Spielern signierter Wilson-Baseball der Baseballmannschaft der LUZ — zweifacher Hochschulmeister bei den JUVINES 1985 und 1987 unter Trainer Luis Marín — mit Widmung an „Rektor der LUZ José ‚Chinco‘ Ferrer“."}
+
+::: {.photo-meta}
+[1985 & 1987 · JUVINES]{.photo-year}
+**Doppelmeister im Hochschul-Baseball**
+Signierter Meisterschaftsball, gewidmet dem Rektor „Chinco“ Ferrer.
+:::
+:::
+
+::: {.photo-card .contain-fit}
+![Sportverdienstorden „Miguel Sanabria I.“ — FEVEDES](../images/memento-orden-miguel-sanabria.JPG){group="galerie-de" description="Abzeichen des Sportverdienstordens „Miguel Sanabria I.“, verliehen vom Venezolanischen Hochschulsportverband (FEVEDES) für sein entschlossenes Engagement im Universitätssport."}
+
+::: {.photo-meta}
+[Hochschulsport · FEVEDES]{.photo-year}
+**Orden „Miguel Sanabria I.“**
+Auszeichnung für Verdienste um den Hochschulsport durch FEVEDES.
+:::
+:::
+
+::: {.photo-card .press-fit}
+![SAPLEZ-Preis — Diario Versión Final](../images/premio-saplez-prensa.png){group="galerie-de" description="Porträt und Interview von Ernesto Vera im Diario Versión Final anlässlich der Verleihung des SAPLEZ-Preises durch die Pequeñas Ligas del Estado Zulia für sein Wirken bei JUVINES, den Bolivarianischen Spielen 1989, Little League 1995 und Maracaibo '98."}
+
+::: {.photo-meta}
+[2009 · Regionalpresse]{.photo-year}
+**SAPLEZ-Preis (*Diario Versión Final*)**
+„Das Wichtigste am Sport ist nicht, länger zu leben, sondern besser zu leben.“
+:::
+:::
+
+::: {.photo-card}
+![Erste Verleihung des SVIP-Ehrenpreises (2022)](../images/premio-svip-2022.jpg){group="galerie-de" description="17. November 2022: Dr. José Chiquinquirá Ferrer nimmt gemeinsam mit seiner Frau Magdalena und seinem Sohn Juan Carlos aus Monterrey an der ersten Verleihung des nach ihm benannten SVIP-Ehrenpreises für akademische Verdienste teil."}
+
+::: {.photo-meta}
+[17. November 2022]{.photo-year}
+**1. Verleihung des SVIP-Ehrenpreises**
+Mit Magdalena und Juan Carlos während der virtuellen Festveranstaltung der SVIP.
+:::
+:::
+
+:::
+
+## Wurzeln und Familienerinnerungen
+
+::: {.photo-grid}
+
+::: {.photo-card .portrait-fit}
+![Rafael Augusto Ferrer Morales, sein Vater](../images/padres-rafael-ferrer.jpg){group="galerie-de" description="Historisches Familienporträt von Rafael Augusto Ferrer Morales (1915–1971), dem Vater von José Chiquinquirá Ferrer González."}
+
+::: {.photo-meta}
+[Wurzeln · Zulia]{.photo-year}
+**Rafael Augusto Ferrer Morales**
+Archivporträt seines Vaters (1915–1971), Pfeiler seiner Herkunft im Zulia.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![Ángela Antonia González de Ferrer, seine Mutter](../images/padres-angela-gonzalez.jpg){group="galerie-de" description="Historisches Familienporträt von Ángela Antonia González de Ferrer (1919–1997), seiner Mutter — ein herausragendes Vorbild an Arbeitskraft, Marienverehrung und festem Glauben an Bildung."}
+
+::: {.photo-meta}
+[Wurzeln · Zulia]{.photo-year}
+**Ángela Antonia González de Ferrer**
+Archivporträt seiner Mutter (1919–1997), unermüdliche Wegbereiterin der Bildung ihrer Kinder.
+:::
+:::
+
+::: {.photo-card}
+![Chincos erstes Auto und sein jüngerer Bruder Euclides](../images/primer-carro-calle-venezuela.jpg){group="galerie-de" description="Historische Aufnahme am Ende der Calle Venezuela im Viertel El Saladillo (Maracaibo): Der kleine Euclides steht neben dem ersten Auto, das Chinco sich dank seines Shell-Stipendiums kaufen konnte; rechts am Rand ist noch die Rückseite des Elternhauses zu erkennen."}
+
+::: {.photo-meta}
+[Maracaibo · 1960er-Jahre]{.photo-year}
+**Das erste Auto und das Elternhaus**
+Sein jüngerer Bruder Euclides neben Chincos erstem Wagen am Ende der Calle Venezuela.
+:::
+:::
+
+::: {.photo-card}
+![Diplomübergabe an seine Schwester Amelia (1978)](../images/graduacion-hermana-amelia.jpeg){group="galerie-de" description="November 1978: Im akademischen Talar an der LUZ überreicht José Chiquinquirá Ferrer seiner Schwester Amelia Rosa persönlich ihr Universitätsdiplom — ein bewegendes Zeichen des akademischen Weges, den er für seine Geschwister eröffnet hat."}
+
+::: {.photo-meta}
+[November 1978]{.photo-year}
+**Abschluss seiner Schwester Amelia**
+Persönliche Übergabe des Universitätsdiploms an der LUZ — ein stolzer Moment für die ganze Familie.
+:::
+:::
+
+::: {.photo-card}
+![Weihnachten im Familienkreis (2006)](../images/navidad-familia-2006.jpg){group="galerie-de" description="Dezember 2006: Weihnachtliches Familientreffen mit Magdalena, Mónica und Angehörigen."}
+
+::: {.photo-meta}
+[Dezember 2006]{.photo-year}
+**Weihnachten in der Familie**
+Gemeinsame Dezembertage im Kreis der Liebsten.
+:::
+:::
+
+::: {.photo-card}
+![Feier zum 70. Geburtstag im Familienkreis](../images/cumpleanos-70-familia-2008.jpg){group="galerie-de" description="Dezember 2008: Feier zum 70. Geburtstag von „Chinco“ Ferrer mit seiner Frau Magdalena Beatriz Paris de Ferrer und ihren drei Kindern Juan Carlos, Mónica Beatriz und José Rafael."}
+
+::: {.photo-meta}
+[Dezember 2008]{.photo-year}
+**70. Geburtstag in der Familie**
+Mit Magdalena und den drei Kindern Juan Carlos, Mónica Beatriz und José Rafael.
+:::
+:::
+
+::: {.photo-card}
+![Beim Tanzen mit Magdalena](../images/chinco-magdalena-baile.jpg){group="galerie-de" description="Ein spontaner, lebensfroher Augenblick beim Tanzen mit seiner Frau Magdalena Beatriz Paris de Ferrer."}
+
+::: {.photo-meta}
+[Familienleben]{.photo-year}
+**Mit Magdalena**
+Ein herzlicher Augenblick voller Musik, Lächeln und Verbundenheit.
+:::
+:::
+
+::: {.photo-card}
+![Herzliches Lachen mit seinem Bruder Oscar](../images/chinco-familia-sonrisa-1.jpg){group="galerie-de" description="Ein herzliches gemeinsames Lachen mit seinem jüngsten Bruder Oscar Ferrer González."}
+
+::: {.photo-meta}
+[Familienerinnerung]{.photo-year}
+**Mit seinem Bruder Oscar**
+Seine gewinnende Herzlichkeit bei einem Familientreffen.
+:::
+:::
+
+::: {.photo-card}
+![Gemeinsames Lächeln mit seiner Schwester Amelia](../images/chinco-familia-sonrisa-2.jpg){group="galerie-de" description="Ein weiterer liebevoller Augenblick voller Freude mit seiner Schwester Amelia Rosa."}
+
+::: {.photo-meta}
+[Familienerinnerung]{.photo-year}
+**Mit seiner Schwester Amelia**
+Fröhliches Wiedersehen im Familienkreis.
+:::
+:::
+
+::: {.photo-card}
+![Wiedersehen der Geschwister Ferrer González](../images/chinco-hermanos-ferrer.jpeg){group="galerie-de" description="Wiedersehen der Geschwister Ferrer González, verbunden durch lebenslange Zuneigung und gemeinsame Wurzeln im Zulia."}
+
+::: {.photo-meta}
+[Geschwister Ferrer González]{.photo-year}
+**Wiedersehen der Geschwister**
+Gemeinsam mit seiner Schwester Amelia und seinen Brüdern.
+:::
+:::
+
+::: {.photo-card}
+![Gespräch mit seinem Bruder Oscar in Atlanta](../images/conversacion-con-oscar.jpeg){group="galerie-de" description="Ein ruhiges Gespräch auf der Terrasse seines Bruders Oscar in Atlanta. Wie Oscar beim Teilen dieses Bildes schrieb: „Immer aufmerksam den klugen Worten deines Vaters lauschend.“"}
+
+::: {.photo-meta}
+[Atlanta, USA]{.photo-year}
+**Im Gespräch mit Oscar**
+„Immer aufmerksam den klugen Worten deines Vaters lauschend.“
+:::
+:::
+
+::: {.photo-card}
+![Über Generationen am Familientisch](../images/familia-generaciones.jpg){group="galerie-de" description="Am Familientisch mit Magdalena, seiner Tochter Mónica Beatriz, seiner Schwiegertochter Ada Yelitza sowie seinen Enkelkindern Alejandra Beatriz und Gabriel Chiquinquirá."}
+
+::: {.photo-meta}
+[Generationen]{.photo-year}
+**Mit Frau, Familie und Enkeln**
+Mit Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz und Gabriel Chiquinquirá.
+:::
+:::
+
+::: {.photo-card .portrait-fit}
+![Bei der Promotionsfeier von José Rafael](../images/chinco-graduacion-jose-rafael.JPG){group="galerie-de" description="Feier anlässlich der Promotion (*Doctorado en Ciencias*) seines Sohnes José Rafael in Altos de Pipe, Venezuela — die beiden Doktoren José Ferrer der Familie."}
+
+::: {.photo-meta}
+[Altos de Pipe, Venezuela]{.photo-year}
+**Promotionsfeier von José Rafael**
+Die beiden Doktoren José Ferrer der Familie.
+:::
+:::
+
+::: {.photo-card}
+![Mit José Rafael in Monterrey](../images/chinco-jose-rafael-monterrey.jpg){group="galerie-de" description="José Chiquinquirá Ferrer gemeinsam mit seinem Sohn José Rafael in Monterrey, Mexiko."}
+
+::: {.photo-meta}
+[Monterrey, Mexiko]{.photo-year}
+**Mit seinem Sohn José Rafael**
+Ein vertrautes Porträt aus seinen Jahren in Monterrey.
+:::
+:::
+
+:::

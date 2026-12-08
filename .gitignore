@@ -2,6 +2,7 @@
 _site/
 .quarto/
 en/.quarto/
+de/.quarto/
 
 # OS & editor files
 .DS_Store
@@ -12,3 +13,4 @@ Thumbs.db
 /.quarto/
 **/*.quarto_ipynb
 en/.gitignore
+de/.gitignore

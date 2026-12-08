@@ -53,7 +53,7 @@ body {
   color: #E8C98A !important;
 }
 
-/* Language switcher pill */
+/* Language switcher pill & dropdown */
 .navbar-nav.ms-auto .nav-link {
   border: 1px solid rgba(232, 201, 138, 0.55);
   border-radius: 999px;
@@ -63,10 +63,34 @@ body {
   background-color: rgba(166, 124, 55, 0.18);
 }
 
-.navbar-nav.ms-auto .nav-link:hover {
+.navbar-nav.ms-auto .nav-link:hover,
+.navbar-nav.ms-auto .nav-link.show {
   background-color: rgba(166, 124, 55, 0.38);
   border-color: #E8C98A;
   color: #FFFFFF !important;
+}
+
+.navbar-nav.ms-auto .dropdown-menu {
+  background-color: #FAF8F5;
+  border: 1px solid #D9D0BF;
+  border-top: 3px solid #A67C37;
+  border-radius: 8px;
+  min-width: 9rem;
+  box-shadow: 0 8px 24px rgba(19, 39, 68, 0.18);
+  padding: 0.35rem 0;
+}
+
+.navbar-nav.ms-auto .dropdown-item {
+  color: #1B365D;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.45rem 1rem;
+}
+
+.navbar-nav.ms-auto .dropdown-item:hover,
+.navbar-nav.ms-auto .dropdown-item:focus {
+  background-color: #EFEAE0;
+  color: #8A6223;
 }
 
 /* Headings */
