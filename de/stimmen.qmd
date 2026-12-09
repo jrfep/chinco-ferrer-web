@@ -56,7 +56,18 @@ Bei der ersten Verleihung des SVIP-Ehrenpreises (dokumentiert im Mitteilungsblat
 
 ## Stimmen von Kollegen, Schülern und Verbänden
 
-Die im offiziellen SVIP-Mitteilungsblatt ***Guanoco* Nr. 74** (10. Dezember 2022) gesammelten Würdigungen zeugen von der tiefen Achtung der venezolanischen Erdöl- und Hochschulgemeinschaft:
+Die im offiziellen SVIP-Mitteilungsblatt ***Guanoco* Nr. 74** (10. Dezember 2022) gesammelten Würdigungen sowie nach seinem Abschied geteilte Nachrichten zeugen von der tiefen Achtung der venezolanischen Erdöl- und Hochschulgemeinschaft:
+
+::: {.testimonial-card}
+> „[In seinen Gedanken über technologische Umbrüche im Ingenieurwesen — vom Rechenschieber über den elektronischen Taschenrechner bis zur künstlichen Intelligenz:] Andere, wie Dr. José Chiquinquirá Ferrer, förderten den Einsatz der Computertechnik und wandten sie ohne Vorbehalte und innovativ in unserem Fach an … Dr. Ferrer, ein Freund dieses Hauses, der uns lehrte, Veränderungen anzunehmen und uns ihnen anzupassen, war zugleich ein Virtuose in allem, was er anpackte, und ein großes Vorbild für uns alle, die wir ihn kennen durften.“
+
+::: {.testimonial-author}
+Efraín Elnesser
+:::
+::: {.testimonial-role}
+Jahresabschlussbotschaft „TRANSICIONES“ an die Mitarbeitenden von CPVEN E&P · Dezember 2026 (Übersetzung aus dem Spanischen)
+:::
+:::
 
 ::: {.testimonial-card}
 > „Er trägt den Namen des bedeutendsten heutigen Vertreters des außergewöhnlichen Talents venezolanischer Erdölingenieure; José Chiquinquirá Ferrer — Chinco für seine Freunde und Schüler — gehört in die Liga der Allerbesten. Mir fällt nur Jones Parra ein, der auf demselben Niveau akademischer Exzellenz steht.“

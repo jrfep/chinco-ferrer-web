@@ -138,6 +138,16 @@ Distinción al mérito deportivo universitario otorgada por FEVEDES.
 :::
 :::
 
+::: {.photo-card}
+![Encuentro con Luis Aparicio Montiel (archivo deportivo, años 80)](images/encuentro-luis-aparicio.jpg){group="galeria" description="Fotografía de archivo publicada en la biografía Mi historia. Luis Aparicio (Augusto Cárdenas, 2011, p. 184, donde apareció por error editorial con el pie de foto «Luis Aparicio con Augusto Cárdenas»). En ella se distingue al Dr. José Chiquinquirá «Chinco» Ferrer saludando y entregando un documento al inmortal del béisbol Luis Aparicio Montiel. Durante el rectorado de Ferrer en LUZ (1984–1988) se instituyó el Premio en Deportes «Luis Aparicio», y la familia conservó una pelota autografiada y dedicada por Aparicio a Chinco."}
+
+::: {.photo-meta}
+[Años 80 · Archivo deportivo]{.photo-year}
+**Encuentro con Luis Aparicio**
+Reproducida en *Mi historia. Luis Aparicio* (p. 184, con pie de foto erróneo en el libro); durante su rectorado LUZ creó el Premio «Luis Aparicio».
+:::
+:::
+
 ::: {.photo-card .press-fit}
 ![Premio SAPLEZ — Diario Versión Final](images/premio-saplez-prensa.png){group="galeria" description="Reseña publicada por Ernesto Vera en el Diario Versión Final con motivo de la entrega del Premio SAPLEZ por las Pequeñas Ligas del Estado Zulia, destacando su liderazgo en JUVINES, Bolivarianos 1989, Pequeñas Ligas 1995 y Maracaibo '98."}
 
@@ -256,12 +266,12 @@ Compartiendo sonrisas en reunión familiar.
 
 
 ::: {.photo-card}
-![Reunión de los hijos del Sr. Rafael Ferrer](images/familia-ferrer-2015.jpg){group="galeria" description="Reunión familiar de los hermanos Ferrer en Maracaibo."}
+![Reunión de los hijos del Sr. Rafael Ferrer](images/familia-ferrer-2015.jpg){group="galeria" description="Reunión familiar de los hermanos Ferrer en Maracaibo (diciembre de 2015). En el centro: Euclides, Carlos («Carlitos»), Oscar, Amelia y Chinco Ferrer."}
 
 ::: {.photo-meta}
-[Maracaibo, Diciembre 2015]{.photo-year}
+[Maracaibo, diciembre de 2015]{.photo-year}
 **Unidad fraternal**
-Chinco fue ejemplo para que todos sus hermanos menores fuesen profesionales universitarios, incluyendo una Abogada, un Licenciado en Química y Biología, dos Ingenieros y un médico. En el centro de la foto Euclides, Carlos ("Carlitos"), Oscar, Eumelia, y Chinco Ferrer.
+Chinco fue ejemplo para que todos sus hermanos menores fuesen profesionales universitarios: una abogada, un licenciado en Química y Biología, dos ingenieros y un médico. En el centro: Euclides, Carlos («Carlitos»), Oscar, Amelia y Chinco Ferrer.
 :::
 :::
 

@@ -56,7 +56,18 @@ En su intervención con motivo de la primera entrega del Premio Honorífico de l
 
 ## En la voz de colegas, discípulos y gremios
 
-Los testimonios recogidos en el boletín oficial ***Guanoco* N.º 74** (Sociedad Venezolana de Ingenieros de Petróleo, 10 de diciembre de 2022) reflejan el respeto y afecto unánime de la comunidad petrolera y universitaria venezolana:
+Los testimonios recogidos en el boletín oficial ***Guanoco* N.º 74** (Sociedad Venezolana de Ingenieros de Petróleo, 10 de diciembre de 2022) y los mensajes compartidos tras su partida reflejan el respeto y afecto unánime de la comunidad petrolera y universitaria venezolana:
+
+::: {.testimonial-card}
+> «[Al reflexionar sobre las transiciones tecnológicas en ingeniería —de la regla de cálculo a la calculadora electrónica y a la inteligencia artificial—:] Otros, como el Dr. José Chiquinquirá Ferrer, impulsaban el uso de la computación, la aplicaban sin complejos y novedosamente en nuestra carrera… El Dr. Ferrer, amigo de esta casa, quien nos enseñó a aceptar los cambios y a adaptarnos a ellos, también fue un virtuoso en lo que emprendió y gran ejemplo de vida para todos los que lo conocimos.»
+
+::: {.testimonial-author}
+Efraín Elnesser
+:::
+::: {.testimonial-role}
+Mensaje «TRANSICIONES» dirigido a los trabajadores de CPVEN E&P · Diciembre de 2026
+:::
+:::
 
 ::: {.testimonial-card}
 > «Lleva el nombre del mejor exponente actual del excepcional talento de los Ingenieros de Petróleo Venezolanos; José Chiquinquirá Ferrer, Chinco para sus amigos y alumnos, está en la clase de los mejores. Solo puedo pensar en Jones Parra para estar en ese mismo nivel de excelencia académica.»

@@ -138,6 +138,16 @@ Auszeichnung für Verdienste um den Hochschulsport durch FEVEDES.
 :::
 :::
 
+::: {.photo-card}
+![Begegnung mit Luis Aparicio Montiel (Sportarchiv, 1980er-Jahre)](../images/encuentro-luis-aparicio.jpg){group="galerie-de" description="Archivaufnahme aus der Biografie Mi historia. Luis Aparicio (Augusto Cárdenas, 2011, S. 184, dort versehentlich mit der Bildunterschrift „Luis Aparicio con Augusto Cárdenas“ abgedruckt). Sie zeigt Dr. José Chiquinquirá „Chinco“ Ferrer beim Händedruck mit der Baseball-Legende Luis Aparicio Montiel. Während Ferrers Rektorat an der LUZ (1984–1988) wurde der Sportpreis „Luis Aparicio“ gestiftet, und die Familie bewahrte einen von Aparicio persönlich für Chinco signierten Baseball auf."}
+
+::: {.photo-meta}
+[1980er-Jahre · Sportarchiv]{.photo-year}
+**Begegnung mit Luis Aparicio**
+Abgedruckt in *Mi historia. Luis Aparicio* (S. 184, im Buch fehlerhaft beschriftet); unter seinem Rektorat stiftete die LUZ den „Luis-Aparicio“-Preis.
+:::
+:::
+
 ::: {.photo-card .press-fit}
 ![SAPLEZ-Preis — Diario Versión Final](../images/premio-saplez-prensa.png){group="galerie-de" description="Porträt und Interview von Ernesto Vera im Diario Versión Final anlässlich der Verleihung des SAPLEZ-Preises durch die Pequeñas Ligas del Estado Zulia für sein Wirken bei JUVINES, den Bolivarianischen Spielen 1989, Little League 1995 und Maracaibo '98."}
 
@@ -235,7 +245,7 @@ Ein herzlicher Augenblick voller Musik, Lächeln und Verbundenheit.
 :::
 
 ::: {.photo-card}
-![Herzliches Lachen mit seinem Bruder Oscar](../images/chinco-familia-sonrisa-1.jpg){group="galerie-de" description="Ein herzliches gemeinsames Lachen mit seinem jüngsten Bruder Oscar Ferrer González."}
+![Herzliches Lachen mit seinem Bruder Oscar](../images/chinco-familia-sonrisa-1.jpg){group="galerie-de" description="Ein herzliches gemeinsames Lachen mit seinem jüngeren Bruder Oscar Ferrer González."}
 
 ::: {.photo-meta}
 [Familienerinnerung]{.photo-year}
@@ -251,6 +261,16 @@ Seine gewinnende Herzlichkeit bei einem Familientreffen.
 [Familienerinnerung]{.photo-year}
 **Mit seiner Schwester Amelia**
 Fröhliches Wiedersehen im Familienkreis.
+:::
+:::
+
+::: {.photo-card}
+![Treffen der Geschwister Ferrer in Maracaibo (2015)](../images/familia-ferrer-2015.jpg){group="galerie-de" description="Familientreffen der Geschwister Ferrer in Maracaibo (Dezember 2015). In der Mitte: Euclides, Carlos („Carlitos“), Oscar, Amelia und Chinco Ferrer."}
+
+::: {.photo-meta}
+[Maracaibo, Dezember 2015]{.photo-year}
+**Geschwisterlicher Zusammenhalt**
+Chinco war das Vorbild dafür, dass alle fünf jüngeren Geschwister ein Universitätsstudium abschlossen: eine Juristin, ein Absolvent in Chemie und Biologie, zwei Ingenieure und ein Arzt. In der Mitte: Euclides, Carlos („Carlitos“), Oscar, Amelia und Chinco Ferrer.
 :::
 :::
 
@@ -278,7 +298,7 @@ Gemeinsam mit seiner Schwester Amelia und seinen Brüdern.
 ![Über Generationen am Familientisch](../images/familia-generaciones.jpg){group="galerie-de" description="Am Familientisch mit Magdalena, seiner Tochter Mónica Beatriz, seiner Schwiegertochter Ada Yelitza sowie seinen Enkelkindern Alejandra Beatriz und Gabriel Chiquinquirá."}
 
 ::: {.photo-meta}
-[Generationen]{.photo-year}
+[Bogotá, Kolumbien 2019]{.photo-year}
 **Mit Frau, Familie und Enkeln**
 Mit Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz und Gabriel Chiquinquirá.
 :::
@@ -288,7 +308,7 @@ Mit Magdalena, Mónica Beatriz, Ada Yelitza, Alejandra Beatriz und Gabriel Chiqu
 ![Bei der Promotionsfeier von José Rafael](../images/chinco-graduacion-jose-rafael.JPG){group="galerie-de" description="Feier anlässlich der Promotion (*Doctorado en Ciencias*) seines Sohnes José Rafael in Altos de Pipe, Venezuela — die beiden Doktoren José Ferrer der Familie."}
 
 ::: {.photo-meta}
-[Altos de Pipe, Venezuela]{.photo-year}
+[Altos de Pipe, Venezuela 2009]{.photo-year}
 **Promotionsfeier von José Rafael**
 Die beiden Doktoren José Ferrer der Familie.
 :::
@@ -298,7 +318,7 @@ Die beiden Doktoren José Ferrer der Familie.
 ![Mit José Rafael in Monterrey](../images/chinco-jose-rafael-monterrey.jpg){group="galerie-de" description="José Chiquinquirá Ferrer gemeinsam mit seinem Sohn José Rafael in Monterrey, Mexiko."}
 
 ::: {.photo-meta}
-[Monterrey, Mexiko]{.photo-year}
+[Monterrey, Mexiko 2025]{.photo-year}
 **Mit seinem Sohn José Rafael**
 Ein vertrautes Porträt aus seinen Jahren in Monterrey.
 :::

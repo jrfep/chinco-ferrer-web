@@ -138,6 +138,16 @@ University sports merit distinction awarded by FEVEDES.
 :::
 :::
 
+::: {.photo-card}
+![Meeting with Hall-of-Famer Luis Aparicio (1980s archival photo)](../images/encuentro-luis-aparicio.jpg){group="gallery-en" description="Archival photograph published in the biography Mi historia. Luis Aparicio (Augusto Cárdenas, 2011, p. 184, where an editorial mix-up mislabeled it 'Luis Aparicio con Augusto Cárdenas'). It shows Dr. José Chiquinquirá 'Chinco' Ferrer shaking hands with and presenting a document to Baseball Hall-of-Famer Luis Aparicio Montiel. During Ferrer's rectorship at LUZ (1984–1988), the university created the 'Luis Aparicio' Sports Award, and the family treasured a baseball autographed and dedicated by Aparicio to Chinco."}
+
+::: {.photo-meta}
+[1980s · Sports Archive]{.photo-year}
+**Meeting with Luis Aparicio**
+Published in *Mi historia. Luis Aparicio* (p. 184, mislabeled in the book); LUZ instituted the “Luis Aparicio” Award during Ferrer's rectorship.
+:::
+:::
+
 ::: {.photo-card .press-fit}
 ![SAPLEZ Award — Diario Versión Final](../images/premio-saplez-prensa.png){group="gallery-en" description="Feature interview by Ernesto Vera in Diario Versión Final marking the presentation of the SAPLEZ Award by Zulia's Little League Directorate for his leadership in JUVINES, the 1989 Bolivarian Games, 1995 Little League, and Maracaibo '98."}
 
@@ -235,7 +245,7 @@ A spontaneous moment of dancing, laughter, and warmth.
 :::
 
 ::: {.photo-card}
-![Warm smiles with his younger brother Oscar](../images/chinco-familia-sonrisa-1.jpg){group="gallery-en" description="Sharing warm laughter alongside his youngest brother, Oscar Ferrer González."}
+![Warm smiles with his younger brother Oscar](../images/chinco-familia-sonrisa-1.jpg){group="gallery-en" description="Sharing warm laughter alongside his younger brother, Oscar Ferrer González."}
 
 ::: {.photo-meta}
 [Family Memory]{.photo-year}
@@ -251,6 +261,16 @@ His approachable warmth during a family gathering.
 [Family Memory]{.photo-year}
 **With His Sister Amelia**
 Warm smiles shared during a family visit.
+:::
+:::
+
+::: {.photo-card}
+![Gathering of the Ferrer siblings in Maracaibo (2015)](../images/familia-ferrer-2015.jpg){group="gallery-en" description="Family gathering of the Ferrer siblings in Maracaibo (December 2015). Center: Euclides, Carlos ('Carlitos'), Oscar, Amelia, and Chinco Ferrer."}
+
+::: {.photo-meta}
+[Maracaibo, December 2015]{.photo-year}
+**Fraternal Unity**
+Chinco inspired all five of his younger siblings to earn university degrees: a lawyer, a Chemistry and Biology graduate, two engineers, and a physician. Center: Euclides, Carlos (“Carlitos”), Oscar, Amelia, and Chinco Ferrer.
 :::
 :::
 

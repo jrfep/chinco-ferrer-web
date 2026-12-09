@@ -56,7 +56,18 @@ Speaking at the inaugural ceremony of the SVIP Honorary Award (published in *Gua
 
 ## From Colleagues, Students & Societies
 
-Tributes published in the official SVIP bulletin ***Guanoco* No. 74** (December 10, 2022) reflect the deep admiration of Venezuela's petroleum and academic community:
+Tributes published in the official SVIP bulletin ***Guanoco* No. 74** (December 10, 2022) alongside messages shared following his passing reflect the deep admiration of Venezuela's petroleum and academic community:
+
+::: {.testimonial-card}
+> “[Reflecting on technological transitions in engineering—from the slide rule to electronic calculators and artificial intelligence:] Others, like Dr. José Chiquinquirá Ferrer, championed the use of computing, applying it openly and innovatively in our discipline… Dr. Ferrer, a friend of this house who taught us to accept change and adapt to it, was also a virtuoso in everything he undertook and a great example of life for all of us who knew him.”
+
+::: {.testimonial-author}
+Efraín Elnesser
+:::
+::: {.testimonial-role}
+“TRANSICIONES” year-end message to the staff of CPVEN E&P · December 2026 (translated from Spanish)
+:::
+:::
 
 ::: {.testimonial-card}
 > “It bears the name of today's finest exponent of the exceptional talent of Venezuelan Petroleum Engineers; José Chiquinquirá Ferrer—Chinco to his friends and students—belongs in the class of the very best. I can only think of Jones Parra as standing at that same level of academic excellence.”
