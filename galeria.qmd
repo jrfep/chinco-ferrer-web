@@ -254,6 +254,18 @@ Compartiendo sonrisas en reunión familiar.
 :::
 :::
 
+
+::: {.photo-card}
+![Reunión de los hijos del Sr. Rafael Ferrer](images/familia-ferrer-2015.jpg){group="galeria" description="Reunión familiar de los hermanos Ferrer en Maracaibo."}
+
+::: {.photo-meta}
+[Maracaibo, Diciembre 2015]{.photo-year}
+**Unidad fraternal**
+Chinco fue ejemplo para que todos sus hermanos menores fuesen profesionales universitarios, incluyendo una Abogada, un Licenciado en Química y Biología, dos Ingenieros y un médico. En el centro de la foto Euclides, Carlos ("Carlitos"), Oscar, Eumelia, y Chinco Ferrer.
+:::
+:::
+
+
 ::: {.photo-card}
 ![Reunión de los hermanos Ferrer González](images/chinco-hermanos-ferrer.jpeg){group="galeria" description="Reencuentro de los hermanos Ferrer González, unidos por el ejemplo, el afecto y el orgullo de sus raíces zulianas."}
 
