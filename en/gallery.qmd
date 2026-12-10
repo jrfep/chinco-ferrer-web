@@ -159,7 +159,7 @@ Published in *Mi historia. Luis Aparicio* (p. 184, mislabeled in the book); LUZ 
 :::
 
 ::: {.photo-card}
-![Inaugural SVIP Award Ceremony (2022)](../images/premio-svip-2022.jpg){group="gallery-en" description="November 17, 2022: Dr. José Chiquinquirá Ferrer with his wife Magdalena and son Juan Carlos joining from Monterrey for the inaugural edition of the SVIP 'Dr. José Chiquinquirá Ferrer' Honorary Award for Academic Merit."}
+![Inaugural SVIP Award Ceremony (2022)](../images/premio-svip-2022.jpg){group="gallery-en" description="November 17, 2022: Dr. José Chiquinquirá Ferrer with his wife Magdalena and son Juan Carlos joining from Santiago (Nuevo León) for the inaugural edition of the SVIP 'Dr. José Chiquinquirá Ferrer' Honorary Award for Academic Merit."}
 
 ::: {.photo-meta}
 [November 17, 2022]{.photo-year}
@@ -315,12 +315,12 @@ The two Drs. José Ferrer in the family.
 :::
 
 ::: {.photo-card}
-![With José Rafael in Monterrey](../images/chinco-jose-rafael-monterrey.jpg){group="gallery-en" description="José Chiquinquirá Ferrer with his son José Rafael in Santiago (Nuevo León), Mexico."}
+![With José Rafael in Santiago (Nuevo León)](../images/chinco-jose-rafael-monterrey.jpg){group="gallery-en" description="José Chiquinquirá Ferrer with his son José Rafael in Santiago (Nuevo León), Mexico."}
 
 ::: {.photo-meta}
 [Santiago (Nuevo León), Mexico 2025]{.photo-year}
 **With His Son José Rafael**
-A close portrait during his later years in Monterrey.
+A close portrait during his later years in Santiago (Nuevo León).
 :::
 :::
 

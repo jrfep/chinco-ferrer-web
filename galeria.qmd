@@ -159,7 +159,7 @@ Reproducida en *Mi historia. Luis Aparicio* (p. 184, con pie de foto erróneo en
 :::
 
 ::: {.photo-card}
-![Primera entrega del Premio SVIP (2022)](images/premio-svip-2022.jpg){group="galeria" description="17 de noviembre de 2022: El Dr. José Chiquinquirá Ferrer junto a su esposa Magdalena y su hijo Juan Carlos participando desde Monterrey en la primera edición del Premio Honorífico «Dr. José Chiquinquirá Ferrer» al Mérito Académico de la SVIP."}
+![Primera entrega del Premio SVIP (2022)](images/premio-svip-2022.jpg){group="galeria" description="17 de noviembre de 2022: El Dr. José Chiquinquirá Ferrer junto a su esposa Magdalena y su hijo Juan Carlos participando desde Santiago (Nuevo León) en la primera edición del Premio Honorífico «Dr. José Chiquinquirá Ferrer» al Mérito Académico de la SVIP."}
 
 ::: {.photo-meta}
 [17 de noviembre de 2022]{.photo-year}
@@ -317,12 +317,12 @@ Los dos Drs. José Ferrer de la familia.
 :::
 
 ::: {.photo-card}
-![Junto a José Rafael en Monterrey](images/chinco-jose-rafael-monterrey.jpg){group="galeria" description="José Chiquinquirá Ferrer junto a su hijo José Rafael en Santiago, Nuevo León, México."}
+![Junto a José Rafael en Santiago (Nuevo León)](images/chinco-jose-rafael-monterrey.jpg){group="galeria" description="José Chiquinquirá Ferrer junto a su hijo José Rafael en Santiago, Nuevo León, México."}
 
 ::: {.photo-meta}
 [Santiago, Nuevo León, México en 2025]{.photo-year}
 **Con su hijo José Rafael**
-Un retrato cercano durante su etapa en Monterrey.
+Un retrato cercano durante su etapa en Santiago (Nuevo León).
 :::
 :::
 

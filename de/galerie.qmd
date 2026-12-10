@@ -159,7 +159,7 @@ Abgedruckt in *Mi historia. Luis Aparicio* (S. 184, im Buch fehlerhaft beschrift
 :::
 
 ::: {.photo-card}
-![Erste Verleihung des SVIP-Ehrenpreises (2022)](../images/premio-svip-2022.jpg){group="galerie-de" description="17. November 2022: Dr. José Chiquinquirá Ferrer nimmt gemeinsam mit seiner Frau Magdalena und seinem Sohn Juan Carlos aus Monterrey an der ersten Verleihung des nach ihm benannten SVIP-Ehrenpreises für akademische Verdienste teil."}
+![Erste Verleihung des SVIP-Ehrenpreises (2022)](../images/premio-svip-2022.jpg){group="galerie-de" description="17. November 2022: Dr. José Chiquinquirá Ferrer nimmt gemeinsam mit seiner Frau Magdalena und seinem Sohn Juan Carlos aus Santiago (Nuevo León) an der ersten Verleihung des nach ihm benannten SVIP-Ehrenpreises für akademische Verdienste teil."}
 
 ::: {.photo-meta}
 [17. November 2022]{.photo-year}
@@ -315,12 +315,12 @@ Die beiden Doktoren José Ferrer der Familie.
 :::
 
 ::: {.photo-card}
-![Mit José Rafael in Monterrey](../images/chinco-jose-rafael-monterrey.jpg){group="galerie-de" description="José Chiquinquirá Ferrer gemeinsam mit seinem Sohn José Rafael in Santiago (Nuevo León), Mexiko."}
+![Mit José Rafael in Santiago (Nuevo León)](../images/chinco-jose-rafael-monterrey.jpg){group="galerie-de" description="José Chiquinquirá Ferrer gemeinsam mit seinem Sohn José Rafael in Santiago (Nuevo León), Mexiko."}
 
 ::: {.photo-meta}
 [Santiago (Nuevo León), Mexiko 2025]{.photo-year}
 **Mit seinem Sohn José Rafael**
-Ein vertrautes Porträt aus seinen Jahren in Monterrey.
+Ein vertrautes Porträt aus seinen Jahren in Santiago (Nuevo León).
 :::
 :::
 
