@@ -317,10 +317,10 @@ Los dos Drs. José Ferrer de la familia.
 :::
 
 ::: {.photo-card}
-![Junto a José Rafael en Monterrey](images/chinco-jose-rafael-monterrey.jpg){group="galeria" description="José Chiquinquirá Ferrer junto a su hijo José Rafael en Monterrey, México."}
+![Junto a José Rafael en Monterrey](images/chinco-jose-rafael-monterrey.jpg){group="galeria" description="José Chiquinquirá Ferrer junto a su hijo José Rafael en Santiago, Nuevo León, México."}
 
 ::: {.photo-meta}
-[Monterrey, México en 2025]{.photo-year}
+[Santiago, Nuevo León, México en 2025]{.photo-year}
 **Con su hijo José Rafael**
 Un retrato cercano durante su etapa en Monterrey.
 :::
