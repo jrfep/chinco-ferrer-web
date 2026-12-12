@@ -36,7 +36,7 @@ Agradecimientos de *Inyección de agua y gas en yacimientos petrolíferos*
 Magdalena Beatriz Paris de Ferrer
 :::
 ::: {.testimonial-role}
-Carta a la Junta Directiva Nacional de la SVIP · Monterrey, 12 de septiembre de 2022
+Carta a la Junta Directiva Nacional de la SVIP · Santiago (Nuevo León), 12 de septiembre de 2022
 :::
 :::
 
@@ -56,7 +56,29 @@ En su intervención con motivo de la primera entrega del Premio Honorífico de l
 
 ## En la voz de colegas, discípulos y gremios
 
-Los testimonios recogidos en el boletín oficial ***Guanoco* N.º 74** (Sociedad Venezolana de Ingenieros de Petróleo, 10 de diciembre de 2022) y los mensajes compartidos tras su partida reflejan el respeto y afecto unánime de la comunidad petrolera y universitaria venezolana:
+Los testimonios recogidos en cartas de colegas de la industria petrolera, en el boletín oficial ***Guanoco* N.º 74** (Sociedad Venezolana de Ingenieros de Petróleo, 10 de diciembre de 2022) y en los mensajes compartidos tras su partida reflejan el respeto y afecto unánime de la comunidad petrolera y universitaria venezolana e internacional:
+
+::: {.testimonial-card}
+> «Conozco al Dr. José Ferrer González desde hace más de 50 años. Siempre trabajó a su máximo potencial; la credibilidad es verdaderamente su energía, su fortaleza, y la conducta moral gobierna todo cuanto emprende. Por eso es un honor ser considerado amigo de esta persona especial que ha dedicado su vida a la educación de varias generaciones de profesionales en Venezuela. Yo soy uno de ellos… Cuando PDVSA emprendió la expansión del CIED, le pidió sumarse al Instituto de Desarrollo Profesional y Técnico: nadie en Venezuela era mejor candidato para esa labor.»
+
+::: {.testimonial-author}
+Ing. Fernando A. Sánchez
+:::
+::: {.testimonial-role}
+Ex Vicepresidente de Recursos Humanos de PDVSA (1994–1999) y Expresidente de la SVIP (2005–2007) · Carta de octubre de 2006 (traducida del inglés)
+:::
+:::
+
+::: {.testimonial-card}
+> «Puedo corroborar su alta capacidad técnica y aporte significativo a la industria petrolera, así como su invalorable calidad humana y humildad con todo el personal que ha estado bajo su cargo y responsabilidad… Como líder de Schlumberger en la caracterización 3D y simulación dinámica del Complejo Antonio Bermúdez funcionó como punto focal en la integración de las disciplinas, logrando un modelo que honra los casi 36 años de historia de producción e inyección, mientras guiaba técnicamente el desarrollo profesional de aproximadamente 12 ingenieros, entre los cuales me incluyo.»
+
+::: {.testimonial-author}
+Ing. Laureano González Rodríguez
+:::
+::: {.testimonial-role}
+Senior Reservoir Engineer, SIS Schlumberger · Carta desde Calgary, 26 de mayo de 2011
+:::
+:::
 
 ::: {.testimonial-card}
 > «[Al reflexionar sobre las transiciones tecnológicas en ingeniería —de la regla de cálculo a la calculadora electrónica y a la inteligencia artificial—:] Otros, como el Dr. José Chiquinquirá Ferrer, impulsaban el uso de la computación, la aplicaban sin complejos y novedosamente en nuestra carrera… El Dr. Ferrer, amigo de esta casa, quien nos enseñó a aceptar los cambios y a adaptarnos a ellos, también fue un virtuoso en lo que emprendió y gran ejemplo de vida para todos los que lo conocimos.»

@@ -56,7 +56,29 @@ Speaking at the inaugural ceremony of the SVIP Honorary Award (published in *Gua
 
 ## From Colleagues, Students & Societies
 
-Tributes published in the official SVIP bulletin ***Guanoco* No. 74** (December 10, 2022) alongside messages shared following his passing reflect the deep admiration of Venezuela's petroleum and academic community:
+Tributes preserved in letters from petroleum industry colleagues, in the official SVIP bulletin ***Guanoco* No. 74** (December 10, 2022), and in messages shared following his passing reflect the deep admiration of the Venezuelan and international petroleum and academic communities:
+
+::: {.testimonial-card}
+> “I have known Dr. Jose Ferrer Gonzalez for more than 50 years. He always worked at full potential; credibility is really his energy, his power, and moral behaviour governs whatever he performs. That is why it is an honor to be considered a friend of this special person who has dedicated his life to the education of several generations of professionals in Venezuela. I am one of them… When PDVSA asked him to come to work in the oil industry as part of the Professional and Technical Institute [of CIED], nobody in Venezuela was a better candidate for the job.”
+
+::: {.testimonial-author}
+Eng. Fernando A. Sánchez
+:::
+::: {.testimonial-role}
+Former PDVSA Vice President of Human Resources (1994–1999) & Past President of SVIP (2005–2007) · Letter of October 2006
+:::
+:::
+
+::: {.testimonial-card}
+> “I can attest with full certainty to his high technical capability and significant contribution to the oil industry, as well as his invaluable human quality and humility toward everyone under his leadership and guidance… Serving as Schlumberger's lead for the 3D characterization and dynamic simulation of the Antonio Bermúdez Complex, he acted as the focal point integrating disciplines to build a simulation model honoring nearly 36 years of production and injection history, while technically mentoring the professional development of approximately 12 engineers, myself included.”
+
+::: {.testimonial-author}
+Eng. Laureano González Rodríguez
+:::
+::: {.testimonial-role}
+Senior Reservoir Engineer, SIS Schlumberger · Letter from Calgary, May 26, 2011 (translated from Spanish)
+:::
+:::
 
 ::: {.testimonial-card}
 > “[Reflecting on technological transitions in engineering—from the slide rule to electronic calculators and artificial intelligence:] Others, like Dr. José Chiquinquirá Ferrer, championed the use of computing, applying it openly and innovatively in our discipline… Dr. Ferrer, a friend of this house who taught us to accept change and adapt to it, was also a virtuoso in everything he undertook and a great example of life for all of us who knew him.”
